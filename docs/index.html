@@ -169,6 +169,22 @@
       padding: 0.4rem 1rem; border-bottom: 1px solid #2a2a2a;
     }
     .fy-seeds-label { font-size: 0.68rem; color: #555; flex-shrink: 0; }
+    .seed-detail {
+      display: inline-flex; flex-direction: column; gap: 0.05rem;
+      padding: 0.25rem 0.55rem; border-radius: 8px;
+      background: #232323; border: 1px solid #3a3a3a; max-width: 220px;
+    }
+    .seed-detail.seed-nogenre { border-style: dashed; border-color: #5a4a2a; }
+    .sd-name { font-size: 0.72rem; color: #ddd; }
+    .sd-genres { font-size: 0.64rem; color: #888; font-style: italic; }
+    .sd-warn { font-size: 0.64rem; color: #c9a227; }
+    .sd-count { font-size: 0.62rem; color: #1DB954; }
+    /* Matched genres on For You results */
+    .da-genres { display: flex; flex-wrap: wrap; gap: 0.2rem; margin-top: 0.25rem; }
+    .mg { font-size: 0.62rem; padding: 0.05rem 0.35rem; border-radius: 999px; border: 1px solid #333; }
+    .mg-exact { color: #1DB954; border-color: #1DB954; }
+    .mg-related { color: #7fbf94; border-color: #3d6b4c; border-style: dashed; cursor: help; }
+    .mg-none { color: #555; }
     /* Spinner */
     .fy-spinner {
       display: flex; align-items: center; justify-content: center; padding: 1.5rem;
@@ -849,26 +865,16 @@
           for (const seed of seedArtists) {
             const d = await spotifyGet('/search?q=' + encodeURIComponent(seed) + '&type=artist&limit=1');
             const a = d?.artists?.items?.[0];
-            if (a) effectiveSeeds.push(a);
+            if (a) effectiveSeeds.push({ ...a, query: seed });
           }
         }
 
         const seedNames = new Set(effectiveSeeds.map(a => a.name.toLowerCase()));
-        const seedGenres = new Set(effectiveSeeds.flatMap(a => a.genres || []));
         const seedIds = effectiveSeeds.slice(0, 5).map(a => a.id);
-
-        const seedsDisplayEl = document.getElementById('fy-seeds-display');
-        if (fyMode === 'spotify' && effectiveSeeds.length && activeTab === 'foryou') {
-          seedsDisplayEl.innerHTML = '<span class="fy-seeds-label">Based on</span>' +
-            effectiveSeeds.map(a => `<span class="seed-tag">${a.name}</span>`).join('');
-          seedsDisplayEl.style.display = '';
-        } else {
-          seedsDisplayEl.style.display = 'none';
-        }
 
         const direct = visible
           .filter(a => seedNames.has(a.name.toLowerCase()))
-          .map(a => ({ ...a, reason: 'In your library' }));
+          .map(a => ({ ...a, reason: 'One of your seed artists', matchedGenres: new Map() }));
 
         let recNames = new Set();
         if (seedIds.length) {
@@ -883,18 +889,14 @@
         }
         const recMatches = visible
           .filter(a => !seedNames.has(a.name.toLowerCase()) && recNames.has(a.name.toLowerCase()))
-          .map(a => ({ ...a, reason: 'Recommended by Spotify' }));
+          .map(a => ({ ...a, reason: 'Recommended by Spotify', matchedGenres: new Map() }));
 
-        const genreMatches = visible
-          .filter(a => !seedNames.has(a.name.toLowerCase()) && !recNames.has(a.name.toLowerCase()) && a.genres.some(g => seedGenres.has(g)))
-          .sort((a, b) => b.genres.filter(g => seedGenres.has(g)).length - a.genres.filter(g => seedGenres.has(g)).length)
-          .slice(0, 10)
-          .map(a => ({
-            ...a,
-            reason: a.genres.filter(g => seedGenres.has(g)).slice(0, 2).join(', ')
-          }));
+        const taken = new Set([...direct, ...recMatches].map(a => a.name.toLowerCase()));
+        const candidates = visible.filter(a => a.genres.length && !taken.has(a.name.toLowerCase()));
+        const { picks, perSeed } = balancedGenreMatches(effectiveSeeds, candidates, MAX_GENRE_MATCHES);
 
-        matches = [...direct, ...recMatches, ...genreMatches];
+        renderSeedsDisplay(effectiveSeeds, perSeed);
+        matches = [...direct, ...recMatches, ...picks];
       }
 
       if (!spotifyToken) {
@@ -905,14 +907,131 @@
         resultsEl.innerHTML = '<div class="discover-none">No matches found — try adding more artists or expanding your Spotify listening history.</div>';
         return;
       }
-      resultsEl.innerHTML = matches.map(a =>
-        `<div class="discover-artist">
-          <span class="da-name">${a.name}${a.genres[0] ? `<span class="da-genre">${a.genres[0]}</span>` : ''}</span>
+      resultsEl.innerHTML = matches.map(a => {
+        // Artist's genres: exact matches bright, related matches dim green (hover shows why), rest grey
+        const genreHtml = a.genres.map(g => {
+          const m = a.matchedGenres.get(g);
+          if (!m) return `<span class="mg mg-none">${esc(g)}</span>`;
+          return m.exact
+            ? `<span class="mg mg-exact" title="Same genre as ${esc(m.seeds.join(', '))}">${esc(g)}</span>`
+            : `<span class="mg mg-related" title="Related to “${esc(m.via)}” (${esc(m.seeds.join(', '))})">${esc(g)} ≈</span>`;
+        }).join('');
+        return `<div class="discover-artist">
+          <span class="da-name">${a.name}</span>
           <span class="da-venue">${a.venue}${a.date ? ` · <span class="da-date">${fmtDate(a.date, true)}</span>` : ''}</span>
           <span class="da-reason">${a.reason}</span>
+          ${genreHtml ? `<span class="da-genres">${genreHtml}</span>` : ''}
           ${artistLinks(a)}
-        </div>`
+        </div>`;
+      }).join('');
+    }
+
+    // ---- Genre matching -------------------------------------------------
+    const MAX_GENRE_MATCHES = 15;
+    // Words too generic to count as a match on their own ("indie folk" vs "indie pop" shouldn't match)
+    const GENRE_MODIFIERS = new Set(['indie', 'alt', 'alternative', 'modern', 'new', 'classic', 'post',
+      'neo', 'art', 'experimental', 'underground', 'contemporary', 'traditional', 'progressive', 'dark',
+      'chicago', 'uk', 'us', 'american', 'british', 'canadian', 'australian', 'la', 'nyc', 'and', 'n', '&']);
+
+    function esc(s) {
+      return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    }
+    function coreWords(genre) {
+      return genre.toLowerCase().split(/[\s\-\/]+/).filter(w => w && !GENRE_MODIFIERS.has(w));
+    }
+    // 1 = same genre, 0.5 = share a core word ("indie folk" ~ "folk", "alt country" ~ "country"), 0 = unrelated
+    function genreSimilarity(a, b) {
+      if (a === b) return 1;
+      const wa = coreWords(a), wb = new Set(coreWords(b));
+      return wa.some(w => wb.has(w)) ? 0.5 : 0;
+    }
+
+    // Score one upcoming artist against one seed: for each of the artist's genres, take its best
+    // match among the seed's genres. Returns { score, genres: Map(artistGenre -> {exact, via}) }.
+    function scoreAgainstSeed(artist, seed) {
+      let score = 0;
+      const genres = new Map();
+      for (const g of artist.genres) {
+        let best = 0, via = null;
+        for (const sg of seed.genres || []) {
+          const s = genreSimilarity(g, sg);
+          if (s > best) { best = s; via = sg; }
+          if (best === 1) break;
+        }
+        if (best > 0) { score += best; genres.set(g, { exact: best === 1, via }); }
+      }
+      return { score, genres };
+    }
+
+    // Round-robin across seeds so every seed contributes results, instead of one genre family
+    // (whose artists carry many overlapping labels) filling the whole list.
+    function balancedGenreMatches(seeds, candidates, limit) {
+      const perSeed = new Map(seeds.map(s => [s.id, 0]));
+      const scored = candidates.map(a => ({ a, bySeed: seeds.map(s => scoreAgainstSeed(a, s)) }));
+      const queues = seeds.map((s, i) =>
+        scored.filter(x => x.bySeed[i].score > 0).sort((x, y) => y.bySeed[i].score - x.bySeed[i].score));
+
+      const picked = new Set();
+      const picks = [];
+      let progress = true;
+      while (picks.length < limit && progress) {
+        progress = false;
+        for (let i = 0; i < seeds.length && picks.length < limit; i++) {
+          const q = queues[i];
+          while (q.length && picked.has(q[0].a.name.toLowerCase())) q.shift();
+          if (!q.length) continue;
+          const x = q.shift();
+          picked.add(x.a.name.toLowerCase());
+          progress = true;
+
+          // Explain the match using every seed it relates to, not just the one that picked it
+          const becauseOf = [];
+          const matchedGenres = new Map();
+          seeds.forEach((s, j) => {
+            const r = x.bySeed[j];
+            if (r.score <= 0) return;
+            becauseOf.push(s.name);
+            perSeed.set(s.id, perSeed.get(s.id) + 1);
+            r.genres.forEach((info, g) => {
+              const cur = matchedGenres.get(g);
+              if (!cur) matchedGenres.set(g, { exact: info.exact, via: info.via, seeds: [s.name] });
+              else {
+                cur.seeds.push(s.name);
+                if (info.exact && !cur.exact) { cur.exact = true; cur.via = info.via; }
+              }
+            });
+          });
+          picks.push({ ...x.a, matchedGenres, reason: 'Because you like ' + becauseOf.join(', ') });
+        }
+      }
+      return { picks, perSeed };
+    }
+
+    // Seed chips: show each seed's genres and how many results it contributed,
+    // and flag seeds Spotify has no genre data for (they can't drive genre matches).
+    function renderSeedsDisplay(seeds, perSeed) {
+      const el = document.getElementById('fy-seeds-display');
+      if (activeTab !== 'foryou') { el.style.display = 'none'; return; }
+      const missing = fyMode === 'custom'
+        ? seedArtists.filter(s => !seeds.some(a => a.query === s))
+        : [];
+      if (!seeds.length && !missing.length) { el.style.display = 'none'; return; }
+
+      const chips = seeds.map(s => {
+        const genres = s.genres || [];
+        const n = perSeed.get(s.id) || 0;
+        const detail = genres.length
+          ? `<span class="sd-genres">${genres.slice(0, 4).map(esc).join(', ')}${genres.length > 4 ? ` +${genres.length - 4}` : ''}</span>`
+          : `<span class="sd-warn">no genre data on Spotify</span>`;
+        return `<span class="seed-detail${genres.length ? '' : ' seed-nogenre'}" title="${esc(genres.join(', ') || 'Spotify lists no genres for this artist, so it can’t drive genre matches')}">
+          <span class="sd-name">${esc(s.name)}${s.query && s.query.toLowerCase() !== s.name.toLowerCase() ? ` <span class="sd-genres">(you typed “${esc(s.query)}”)</span>` : ''}</span>${detail}<span class="sd-count">${n} match${n === 1 ? '' : 'es'}</span>
+        </span>`;
+      }).join('');
+      const notFound = missing.map(s =>
+        `<span class="seed-detail seed-nogenre"><span class="sd-name">${esc(s)}</span><span class="sd-warn">not found on Spotify</span></span>`
       ).join('');
+      el.innerHTML = `<span class="fy-seeds-label">${fyMode === 'custom' ? 'Matched as' : 'Based on'}</span>` + chips + notFound;
+      el.style.display = '';
     }
 
     document.getElementById('subtab-spotify').addEventListener('click', () => {
