@@ -957,10 +957,11 @@
     async function handleOAuthCallback() {
       const params = new URLSearchParams(window.location.search);
       const code = params.get('code');
-      if (!code) return;
+      if (!code && !params.get('error')) return false;
       history.replaceState({}, '', window.location.pathname);
+      if (!code) return true;  // user cancelled on Spotify; still return to For You
       const verifier = sessionStorage.getItem('pkce_v');
-      if (!verifier) return;
+      if (!verifier) return true;
       sessionStorage.removeItem('pkce_v');
       const body = new URLSearchParams({
         client_id: CLIENT_ID, grant_type: 'authorization_code',
@@ -974,10 +975,16 @@
         saveToken(d.access_token);
         spotifyToken = d.access_token;
       }
+      return true;
     }
 
     (async () => {
-      await handleOAuthCallback();
+      const returningFromSpotify = await handleOAuthCallback();
+      // After the Spotify redirect, land back on the For You tab (Spotify sub-tab)
+      if (returningFromSpotify) {
+        fyMode = 'spotify';
+        document.querySelector('.dtab[data-tab="foryou"]').click();
+      }
       updateForYouUI();
       renderSeedTags();
       runRecommendations();
