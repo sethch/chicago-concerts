@@ -1,99 +1,6 @@
 {
-  "updated": "2026-12-12T03:12:57Z",
+  "updated": "2026-12-15T09:04:05Z",
   "artists": [
-    {
-      "name": "Henhouse Prowlers",
-      "venue": "Lincoln Hall",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/12-11-2026-henhouse-prowlers/",
-      "date": "2027-12-11",
-      "spotify_url": "https://open.spotify.com/artist/5chLjAHz51WiBIKu9cU1LD",
-      "genres": [
-        "bluegrass",
-        "newgrass"
-      ],
-      "popularity": 18
-    },
-    {
-      "name": "Tommy Fleece",
-      "venue": "Schubas",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/12-11-2026-tommy-fleece/",
-      "date": "2027-12-11",
-      "spotify_url": "https://open.spotify.com/artist/4vv1Y8dwByLcOJ8Wdsxrfg",
-      "genres": [
-        "electroclash",
-        "hyperpop"
-      ],
-      "popularity": 45
-    },
-    {
-      "name": "UKG Night with Heily Beatz, Pasha, Peck, Guesst",
-      "venue": "Schubas",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/12-11-2026-meet-me-upstairs/",
-      "date": "2027-12-11",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "Pinksqueeze",
-      "venue": "Lincoln Hall",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/12-12-2026-pinksqueeze/",
-      "date": "2026-12-12",
-      "spotify_url": "https://open.spotify.com/artist/5rLhyQMfUl5FkWODQPXXML",
-      "genres": [
-        "riot grrrl",
-        "queercore"
-      ],
-      "popularity": 10
-    },
-    {
-      "name": "Late Night Thoughts",
-      "venue": "Schubas",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/12-12-2026-late-night-thoughts/",
-      "date": "2026-12-12",
-      "spotify_url": "https://open.spotify.com/artist/71o2qG4Qam85pPaPlw4zhN",
-      "genres": [
-        "folk pop"
-      ],
-      "popularity": 62
-    },
-    {
-      "name": "Molly Carberry",
-      "venue": "Schubas",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/12-13-2026-molly-carberry/",
-      "date": "2026-12-13",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "The Brothers Sinatra Holiday Special",
-      "venue": "Schubas",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/12-13-2026-the-brothers-sinatra-holiday-special/",
-      "date": "2026-12-13",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "Wide Orbit",
-      "venue": "Schubas",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/12-15-2026-high-five/",
-      "date": "2026-12-15",
-      "spotify_url": "https://open.spotify.com/artist/76wnntKKXAHupWwI7tD94X",
-      "genres": [
-        "alternative pop"
-      ],
-      "popularity": 10
-    },
     {
       "name": "Schtick",
       "venue": "Schubas",
@@ -105,6 +12,16 @@
       "popularity": 1
     },
     {
+      "name": "Wide Orbit",
+      "venue": "Schubas",
+      "venue_url": "https://www.lh-st.com/shows/",
+      "show_url": "https://lh-st.com/shows/12-15-2026-high-five/",
+      "date": "2026-12-15",
+      "spotify_url": "https://open.spotify.com/artist/76wnntKKXAHupWwI7tD94X",
+      "genres": [],
+      "popularity": 9
+    },
+    {
       "name": "Emma Ruth Rundle",
       "venue": "Lincoln Hall",
       "venue_url": "https://www.lh-st.com/shows/",
@@ -114,8 +31,8 @@
       "genres": [
         "sludge metal",
         "doom metal",
-        "southern gothic",
-        "drone metal"
+        "drone metal",
+        "southern gothic"
       ],
       "popularity": 44
     },
@@ -200,12 +117,11 @@
       "venue_url": "https://www.lh-st.com/shows/",
       "show_url": "https://lh-st.com/shows/12-21-2026-miriah/",
       "date": "2026-12-21",
-      "spotify_url": "https://open.spotify.com/artist/2Znyc6i6KrQLwJ5xGxoFxB",
+      "spotify_url": "https://open.spotify.com/artist/5DkWvpsvEvNmUd5t0jggNt",
       "genres": [
-        "alternative r&b",
-        "indie r&b"
+        "retro soul"
       ],
-      "popularity": 31
+      "popularity": 30
     },
     {
       "name": "Josh Spinner",
@@ -215,7 +131,7 @@
       "date": "2026-12-22",
       "spotify_url": "https://open.spotify.com/artist/6r7tT2u62mlHkfk5ZAnQxW",
       "genres": [],
-      "popularity": 7
+      "popularity": 6
     },
     {
       "name": "Rolled Oats",
@@ -327,7 +243,7 @@
         "gothic rock",
         "deathrock"
       ],
-      "popularity": 38
+      "popularity": 37
     },
     {
       "name": "sunshy",
@@ -352,16 +268,6 @@
       "popularity": 0
     },
     {
-      "name": "Hollow Bastion",
-      "venue": "Schubas",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/01-09-2027-hollow-bastion-tnk/",
-      "date": "2027-01-09",
-      "spotify_url": "https://open.spotify.com/artist/7wtsdpC5XVsxap879lzhFV",
-      "genres": [],
-      "popularity": 18
-    },
-    {
       "name": "Horsegirl",
       "venue": "Lincoln Hall",
       "venue_url": "https://www.lh-st.com/shows/",
@@ -371,7 +277,17 @@
       "genres": [
         "lo-fi indie"
       ],
-      "popularity": 37
+      "popularity": 36
+    },
+    {
+      "name": "Hollow Bastion",
+      "venue": "Schubas",
+      "venue_url": "https://www.lh-st.com/shows/",
+      "show_url": "https://lh-st.com/shows/01-09-2027-hollow-bastion-tnk/",
+      "date": "2027-01-09",
+      "spotify_url": "https://open.spotify.com/artist/7wtsdpC5XVsxap879lzhFV",
+      "genres": [],
+      "popularity": 18
     },
     {
       "name": "DJ MR. DR.",
@@ -444,6 +360,16 @@
       "popularity": 0
     },
     {
+      "name": "Chrissy Chlapecka",
+      "venue": "Lincoln Hall",
+      "venue_url": "https://www.lh-st.com/shows/",
+      "show_url": "https://lh-st.com/shows/01-16-2027-chrissy-chlapecka-tnk/",
+      "date": "2027-01-16",
+      "spotify_url": "https://open.spotify.com/artist/7L5no8Dp7Y2Gk0L1JIWj9S",
+      "genres": [],
+      "popularity": 45
+    },
+    {
       "name": "Them & I",
       "venue": "Schubas",
       "venue_url": "https://www.lh-st.com/shows/",
@@ -454,16 +380,6 @@
       "popularity": 60
     },
     {
-      "name": "Chrissy Chlapecka",
-      "venue": "Lincoln Hall",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/01-16-2027-chrissy-chlapecka-tnk/",
-      "date": "2027-01-16",
-      "spotify_url": "https://open.spotify.com/artist/7L5no8Dp7Y2Gk0L1JIWj9S",
-      "genres": [],
-      "popularity": 46
-    },
-    {
       "name": "Presley Regier",
       "venue": "Schubas",
       "venue_url": "https://www.lh-st.com/shows/",
@@ -471,7 +387,7 @@
       "date": "2027-01-17",
       "spotify_url": "https://open.spotify.com/artist/7AAHfakMQan4p04ozZhhwc",
       "genres": [],
-      "popularity": 54
+      "popularity": 53
     },
     {
       "name": "ktwheels",
@@ -481,7 +397,7 @@
       "date": "2027-01-18",
       "spotify_url": "https://open.spotify.com/artist/0zJLVtcmWx4j0xD65Fkma8",
       "genres": [],
-      "popularity": 5
+      "popularity": 4
     },
     {
       "name": "Jon Spencer",
@@ -495,6 +411,16 @@
         "blues rock"
       ],
       "popularity": 42
+    },
+    {
+      "name": "Foto Flo",
+      "venue": "Schubas",
+      "venue_url": "https://www.lh-st.com/shows/",
+      "show_url": "https://lh-st.com/shows/01-20-2027-foto-flo/",
+      "date": "2027-01-20",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
     },
     {
       "name": "Mollie Elizabeth: People Pleaser Live",
@@ -514,17 +440,7 @@
       "date": "2027-01-21",
       "spotify_url": "https://open.spotify.com/artist/5HMQ8Ndq4fhuLwhealQFO3",
       "genres": [],
-      "popularity": 47
-    },
-    {
-      "name": "Scoochie Boochie",
-      "venue": "Lincoln Hall",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/01-22-2027-scoochie-boochie-tnk/",
-      "date": "2027-01-22",
-      "spotify_url": "https://open.spotify.com/artist/5bHXUitr6IzklATeeXZm8Z",
-      "genres": [],
-      "popularity": 36
+      "popularity": 48
     },
     {
       "name": "Star Moles",
@@ -537,15 +453,13 @@
       "popularity": 52
     },
     {
-      "name": "Wombo",
+      "name": "Scoochie Boochie",
       "venue": "Lincoln Hall",
       "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/01-23-2027-krill-wombo-tnk/",
-      "date": "2027-01-23",
-      "spotify_url": "https://open.spotify.com/artist/67GGyFejJ19UWUjJlLhJq4",
-      "genres": [
-        "egg punk"
-      ],
+      "show_url": "https://lh-st.com/shows/01-22-2027-scoochie-boochie-tnk/",
+      "date": "2027-01-22",
+      "spotify_url": "https://open.spotify.com/artist/5bHXUitr6IzklATeeXZm8Z",
+      "genres": [],
       "popularity": 36
     },
     {
@@ -557,6 +471,18 @@
       "spotify_url": "https://open.spotify.com/artist/4ece8MHBxffv0dw7gThk6M",
       "genres": [],
       "popularity": 39
+    },
+    {
+      "name": "Wombo",
+      "venue": "Lincoln Hall",
+      "venue_url": "https://www.lh-st.com/shows/",
+      "show_url": "https://lh-st.com/shows/01-23-2027-krill-wombo-tnk/",
+      "date": "2027-01-23",
+      "spotify_url": "https://open.spotify.com/artist/67GGyFejJ19UWUjJlLhJq4",
+      "genres": [
+        "egg punk"
+      ],
+      "popularity": 36
     },
     {
       "name": "One Night Live Folk Alliance Pre-Party",
@@ -589,7 +515,7 @@
         "experimental hip hop",
         "alternative hip hop"
       ],
-      "popularity": 36
+      "popularity": 35
     },
     {
       "name": "Helen Sun",
@@ -621,7 +547,7 @@
       "genres": [
         "art pop"
       ],
-      "popularity": 39
+      "popularity": 40
     },
     {
       "name": "Max Fry",
@@ -631,17 +557,17 @@
       "date": "2027-01-29",
       "spotify_url": "https://open.spotify.com/artist/3P01oaWiEJ2uI7ZwUuaMNy",
       "genres": [],
-      "popularity": 54
+      "popularity": 53
     },
     {
-      "name": "Ciar\u00e1n",
-      "venue": "Lincoln Hall",
+      "name": "Dolce & Kabanes",
+      "venue": "Schubas",
       "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/01-30-2027-ciaran-tnk/",
-      "date": "2027-01-30",
-      "spotify_url": "https://open.spotify.com/artist/5HgoNOsxY7EPHk2MvsECfc",
+      "show_url": "https://lh-st.com/shows/01-29-2027-meet-me-upstairs/",
+      "date": "2027-01-29",
+      "spotify_url": "",
       "genres": [],
-      "popularity": 53
+      "popularity": 0
     },
     {
       "name": "BIG SIS",
@@ -654,6 +580,16 @@
       "popularity": 38
     },
     {
+      "name": "Ciar\u00e1n",
+      "venue": "Lincoln Hall",
+      "venue_url": "https://www.lh-st.com/shows/",
+      "show_url": "https://lh-st.com/shows/01-30-2027-ciaran-tnk/",
+      "date": "2027-01-30",
+      "spotify_url": "https://open.spotify.com/artist/5HgoNOsxY7EPHk2MvsECfc",
+      "genres": [],
+      "popularity": 53
+    },
+    {
       "name": "Jake Minch",
       "venue": "Lincoln Hall",
       "venue_url": "https://www.lh-st.com/shows/",
@@ -661,7 +597,7 @@
       "date": "2027-01-31",
       "spotify_url": "https://open.spotify.com/artist/7Lfq2a2cpwQBdDzo7SW1HC",
       "genres": [],
-      "popularity": 46
+      "popularity": 45
     },
     {
       "name": "Schlupp",
@@ -703,7 +639,7 @@
       "venue_url": "https://www.lh-st.com/shows/",
       "show_url": "https://lh-st.com/shows/02-04-2027-sarah-z/",
       "date": "2027-02-04",
-      "spotify_url": "https://open.spotify.com/artist/7kvi7jNpwFNWMBtAf7rqLq",
+      "spotify_url": "https://open.spotify.com/artist/7J01Z4Hjg8cZ2fBvTSMwOK",
       "genres": [],
       "popularity": 0
     },
@@ -758,17 +694,7 @@
         "indie electronic",
         "bedroom pop"
       ],
-      "popularity": 39
-    },
-    {
-      "name": "Marian Hill",
-      "venue": "Lincoln Hall",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/02-10-2027-marian-hill/",
-      "date": "2027-02-10",
-      "spotify_url": "https://open.spotify.com/artist/1xHQO9GJIW9OXHxGBISYc5",
-      "genres": [],
-      "popularity": 53
+      "popularity": 38
     },
     {
       "name": "Ruby Plume",
@@ -781,7 +707,17 @@
         "indie folk",
         "alternative pop"
       ],
-      "popularity": 36
+      "popularity": 37
+    },
+    {
+      "name": "Marian Hill",
+      "venue": "Lincoln Hall",
+      "venue_url": "https://www.lh-st.com/shows/",
+      "show_url": "https://lh-st.com/shows/02-10-2027-marian-hill/",
+      "date": "2027-02-10",
+      "spotify_url": "https://open.spotify.com/artist/1xHQO9GJIW9OXHxGBISYc5",
+      "genres": [],
+      "popularity": 53
     },
     {
       "name": "An Evening with Dan Campbell",
@@ -792,16 +728,6 @@
       "spotify_url": "",
       "genres": [],
       "popularity": 0
-    },
-    {
-      "name": "Hans Williams",
-      "venue": "Lincoln Hall",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/02-12-2027-hans-williams/",
-      "date": "2027-02-12",
-      "spotify_url": "https://open.spotify.com/artist/3SEkDN2vusR7CIyehzfJaj",
-      "genres": [],
-      "popularity": 59
     },
     {
       "name": "The Vulgar Boatmen",
@@ -818,6 +744,16 @@
       "popularity": 14
     },
     {
+      "name": "Hans Williams",
+      "venue": "Lincoln Hall",
+      "venue_url": "https://www.lh-st.com/shows/",
+      "show_url": "https://lh-st.com/shows/02-12-2027-hans-williams/",
+      "date": "2027-02-12",
+      "spotify_url": "https://open.spotify.com/artist/3SEkDN2vusR7CIyehzfJaj",
+      "genres": [],
+      "popularity": 59
+    },
+    {
       "name": "Isobel",
       "venue": "Schubas",
       "venue_url": "https://www.lh-st.com/shows/",
@@ -827,7 +763,7 @@
       "genres": [
         "bedroom pop"
       ],
-      "popularity": 43
+      "popularity": 45
     },
     {
       "name": "JONAH YANO",
@@ -857,7 +793,7 @@
       "date": "2027-02-18",
       "spotify_url": "https://open.spotify.com/artist/3bmlmoASHg6ycjrKV05CP2",
       "genres": [],
-      "popularity": 55
+      "popularity": 54
     },
     {
       "name": "Bo Staloch",
@@ -879,7 +815,7 @@
       "genres": [
         "hyperpop"
       ],
-      "popularity": 56
+      "popularity": 55
     },
     {
       "name": "Danz CM",
@@ -1016,7 +952,7 @@
       "genres": [
         "slowcore"
       ],
-      "popularity": 50
+      "popularity": 51
     },
     {
       "name": "Crowe Boys",
@@ -1051,6 +987,16 @@
       "popularity": 48
     },
     {
+      "name": "Ridgeclub",
+      "venue": "Schubas",
+      "venue_url": "https://www.lh-st.com/shows/",
+      "show_url": "https://lh-st.com/shows/03-07-2027-ridgeclub/",
+      "date": "2027-03-07",
+      "spotify_url": "https://open.spotify.com/artist/4MT74NV1GnOKWtwpEVRRu1",
+      "genres": [],
+      "popularity": 66
+    },
+    {
       "name": "THAO (Full Band) \"SHOW ME\" TOUR",
       "venue": "Lincoln Hall",
       "venue_url": "https://www.lh-st.com/shows/",
@@ -1059,16 +1005,6 @@
       "spotify_url": "",
       "genres": [],
       "popularity": 0
-    },
-    {
-      "name": "Ridgeclub",
-      "venue": "Schubas",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/03-07-2027-ridgeclub/",
-      "date": "2027-03-07",
-      "spotify_url": "https://open.spotify.com/artist/4MT74NV1GnOKWtwpEVRRu1",
-      "genres": [],
-      "popularity": 67
     },
     {
       "name": "Roar",
@@ -1101,6 +1037,16 @@
       "popularity": 43
     },
     {
+      "name": "Brooke Alexx",
+      "venue": "Schubas",
+      "venue_url": "https://www.lh-st.com/shows/",
+      "show_url": "https://lh-st.com/shows/03-11-2027-brooke-alexx/",
+      "date": "2027-03-11",
+      "spotify_url": "https://open.spotify.com/artist/76OGIUhWyFyKOvhRuueDa7",
+      "genres": [],
+      "popularity": 42
+    },
+    {
       "name": "Forrest Nolan",
       "venue": "Lincoln Hall",
       "venue_url": "https://www.lh-st.com/shows/",
@@ -1111,14 +1057,14 @@
       "popularity": 52
     },
     {
-      "name": "Brooke Alexx",
-      "venue": "Schubas",
+      "name": "The Braymores",
+      "venue": "Lincoln Hall",
       "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/03-11-2027-brooke-alexx/",
-      "date": "2027-03-11",
-      "spotify_url": "https://open.spotify.com/artist/76OGIUhWyFyKOvhRuueDa7",
+      "show_url": "https://lh-st.com/shows/03-12-2027-the-braymores/",
+      "date": "2027-03-12",
+      "spotify_url": "https://open.spotify.com/artist/7CrVM33l2Pt32fCxJWGVw6",
       "genres": [],
-      "popularity": 43
+      "popularity": 42
     },
     {
       "name": "Anna Shoemaker",
@@ -1127,16 +1073,6 @@
       "show_url": "https://lh-st.com/shows/03-12-2027-anna-shoemaker/",
       "date": "2027-03-12",
       "spotify_url": "https://open.spotify.com/artist/3STjhKc10jr3X60mDRpHV4",
-      "genres": [],
-      "popularity": 43
-    },
-    {
-      "name": "The Braymores",
-      "venue": "Lincoln Hall",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/03-12-2027-the-braymores/",
-      "date": "2027-03-12",
-      "spotify_url": "https://open.spotify.com/artist/7CrVM33l2Pt32fCxJWGVw6",
       "genres": [],
       "popularity": 42
     },
@@ -1201,6 +1137,16 @@
       "popularity": 62
     },
     {
+      "name": "FORAGER",
+      "venue": "Schubas",
+      "venue_url": "https://www.lh-st.com/shows/",
+      "show_url": "https://lh-st.com/shows/03-20-2027-forager/",
+      "date": "2027-03-20",
+      "spotify_url": "https://open.spotify.com/artist/0DT51FXXTBgRb2YykneEyb",
+      "genres": [],
+      "popularity": 35
+    },
+    {
       "name": "Games We Play",
       "venue": "Lincoln Hall",
       "venue_url": "https://www.lh-st.com/shows/",
@@ -1211,16 +1157,6 @@
         "pop punk"
       ],
       "popularity": 45
-    },
-    {
-      "name": "FORAGER",
-      "venue": "Schubas",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/03-20-2027-forager/",
-      "date": "2027-03-20",
-      "spotify_url": "https://open.spotify.com/artist/0DT51FXXTBgRb2YykneEyb",
-      "genres": [],
-      "popularity": 35
     },
     {
       "name": "Priya Ragu",
@@ -1294,7 +1230,7 @@
       "genres": [
         "pop singer-songwriter"
       ],
-      "popularity": 40
+      "popularity": 39
     },
     {
       "name": "almost a.m.",
@@ -1400,7 +1336,9 @@
       "show_url": "https://lh-st.com/shows/04-07-2027-worldpeace-dmt/",
       "date": "2027-04-07",
       "spotify_url": "https://open.spotify.com/artist/48Nf4afKn9nV8OqgnTP7dV",
-      "genres": [],
+      "genres": [
+        "electroclash"
+      ],
       "popularity": 43
     },
     {
@@ -1421,7 +1359,7 @@
       "date": "2027-04-08",
       "spotify_url": "https://open.spotify.com/artist/3JGxLjd5coSPknSlbYyNLw",
       "genres": [],
-      "popularity": 60
+      "popularity": 59
     },
     {
       "name": "Ash",
@@ -1463,13 +1401,9 @@
       "venue_url": "https://www.lh-st.com/shows/",
       "show_url": "https://lh-st.com/shows/04-09-2027-mercury/",
       "date": "2027-04-09",
-      "spotify_url": "https://open.spotify.com/artist/77oD8X9qLXZhpbCjv53l5n",
-      "genres": [
-        "neo-psychedelic",
-        "shoegaze",
-        "space rock"
-      ],
-      "popularity": 43
+      "spotify_url": "https://open.spotify.com/artist/0MaDtBu4Hw0qLH95poDSCk",
+      "genres": [],
+      "popularity": 53
     },
     {
       "name": "Ron Gallo",
@@ -1501,7 +1435,7 @@
       "date": "2027-04-12",
       "spotify_url": "https://open.spotify.com/artist/3uhjejTsZkmlshdJwNP35x",
       "genres": [],
-      "popularity": 39
+      "popularity": 40
     },
     {
       "name": "Rikas",
@@ -1553,16 +1487,6 @@
       "popularity": 59
     },
     {
-      "name": "Beach Weather",
-      "venue": "Lincoln Hall",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/04-21-2027-beach-weather/",
-      "date": "2027-04-21",
-      "spotify_url": "https://open.spotify.com/artist/7I3bkknknQkIiatWiupQgD",
-      "genres": [],
-      "popularity": 69
-    },
-    {
       "name": "Knifeplay",
       "venue": "Schubas",
       "venue_url": "https://www.lh-st.com/shows/",
@@ -1574,7 +1498,17 @@
         "slowcore",
         "dream pop"
       ],
-      "popularity": 34
+      "popularity": 35
+    },
+    {
+      "name": "Beach Weather",
+      "venue": "Lincoln Hall",
+      "venue_url": "https://www.lh-st.com/shows/",
+      "show_url": "https://lh-st.com/shows/04-21-2027-beach-weather/",
+      "date": "2027-04-21",
+      "spotify_url": "https://open.spotify.com/artist/7I3bkknknQkIiatWiupQgD",
+      "genres": [],
+      "popularity": 69
     },
     {
       "name": "The F16s",
@@ -1600,6 +1534,16 @@
       "popularity": 36
     },
     {
+      "name": "Marielle Kraft",
+      "venue": "Schubas",
+      "venue_url": "https://www.lh-st.com/shows/",
+      "show_url": "https://lh-st.com/shows/04-24-2027-marielle-kraft/",
+      "date": "2027-04-24",
+      "spotify_url": "https://open.spotify.com/artist/2RQN5dFKtdR5cXWsZtSldV",
+      "genres": [],
+      "popularity": 36
+    },
+    {
       "name": "Peel Dream Magazine",
       "venue": "Lincoln Hall",
       "venue_url": "https://www.lh-st.com/shows/",
@@ -1610,17 +1554,7 @@
         "shoegaze",
         "dream pop"
       ],
-      "popularity": 36
-    },
-    {
-      "name": "Marielle Kraft",
-      "venue": "Schubas",
-      "venue_url": "https://www.lh-st.com/shows/",
-      "show_url": "https://lh-st.com/shows/04-24-2027-marielle-kraft/",
-      "date": "2027-04-24",
-      "spotify_url": "https://open.spotify.com/artist/2RQN5dFKtdR5cXWsZtSldV",
-      "genres": [],
-      "popularity": 36
+      "popularity": 35
     },
     {
       "name": "YE\u0418DRY",
@@ -1740,7 +1674,8 @@
       "spotify_url": "https://open.spotify.com/artist/1eiXrvua27VlWgZ9kiaIn6",
       "genres": [
         "neofolk",
-        "drone"
+        "drone",
+        "art pop"
       ],
       "popularity": 44
     },
@@ -1786,19 +1721,6 @@
       "spotify_url": "",
       "genres": [],
       "popularity": 0
-    },
-    {
-      "name": "FACS",
-      "venue": "Empty Bottle",
-      "venue_url": "https://www.emptybottle.com",
-      "show_url": "https://www.ticketweb.com/event/facs-parking-temps-empty-bottle-tickets/14326914",
-      "date": "2026-12-12",
-      "spotify_url": "https://open.spotify.com/artist/2h0hfblKFcjOdz52vre1OV",
-      "genres": [
-        "noise rock",
-        "post-punk"
-      ],
-      "popularity": 15
     },
     {
       "name": "Meat Wave",
@@ -1945,39 +1867,27 @@
       "genres": [
         "americana"
       ],
-      "popularity": 50
+      "popularity": 49
     },
     {
-      "name": "Rat Tally / Hearthands / Giant Pit of Glass",
+      "name": "Ric Wilson",
       "venue": "Empty Bottle",
       "venue_url": "https://www.emptybottle.com",
-      "show_url": "https://www.ticketweb.com/event/rat-tally-hearthands-empty-bottle-tickets/14415154",
-      "date": "2026-12-13",
+      "show_url": "https://www.ticketweb.com/event/disco-dance-party-for-reggie-empty-bottle-tickets/15083233",
+      "date": "2026-12-26",
+      "spotify_url": "https://open.spotify.com/artist/34zbMuAgXxsgqnGXSxWvCR",
+      "genres": [],
+      "popularity": 42
+    },
+    {
+      "name": "John Cicora and the Nootka Sound / Fina",
+      "venue": "Empty Bottle",
+      "venue_url": "https://www.emptybottle.com",
+      "show_url": "https://www.ticketweb.com/event/john-cicora-and-the-nootka-empty-bottle-tickets/14426194",
+      "date": "2026-12-16",
       "spotify_url": "",
       "genres": [],
       "popularity": 0
-    },
-    {
-      "name": "*SOLD OUT* HEATHEN AXE / Prime Angel Weather / Mild Violence / DJ Bill Roe",
-      "venue": "Empty Bottle",
-      "venue_url": "https://www.emptybottle.com",
-      "show_url": "https://www.ticketweb.com/event/sold-out-heathen-axe-empty-bottle-tickets/14941653",
-      "date": "2026-12-11",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "The Hoyle Brothers",
-      "venue": "Empty Bottle",
-      "venue_url": "https://www.emptybottle.com",
-      "show_url": "https://www.ticketweb.com/event/hard-country-honky-tonk-with-empty-bottle-tickets/14027714",
-      "date": "2026-12-11",
-      "spotify_url": "https://open.spotify.com/artist/47xT8n3IGT49b3OMPJOd0e",
-      "genres": [
-        "honky tonk"
-      ],
-      "popularity": 3
     },
     {
       "name": "Ego Doppler (EP Release) / Maximiano / Twila Ping",
@@ -1990,11 +1900,11 @@
       "popularity": 0
     },
     {
-      "name": "John Cicora and the Nootka Sound / Fina",
+      "name": "Pop-Up Merch Sale & Box Office",
       "venue": "Empty Bottle",
       "venue_url": "https://www.emptybottle.com",
-      "show_url": "https://www.ticketweb.com/event/john-cicora-and-the-nootka-empty-bottle-tickets/14426194",
-      "date": "2026-12-16",
+      "show_url": "https://www.ticketweb.com/event/pop-up-merch-sale-empty-bottle-tickets/15112323",
+      "date": "2026-12-18",
       "spotify_url": "",
       "genres": [],
       "popularity": 0
@@ -2010,6 +1920,18 @@
       "popularity": 0
     },
     {
+      "name": "The Hoyle Brothers",
+      "venue": "Empty Bottle",
+      "venue_url": "https://www.emptybottle.com",
+      "show_url": "https://www.ticketweb.com/event/hard-country-honky-tonk-with-empty-bottle-tickets/14027834",
+      "date": "2026-12-18",
+      "spotify_url": "https://open.spotify.com/artist/47xT8n3IGT49b3OMPJOd0e",
+      "genres": [
+        "honky tonk"
+      ],
+      "popularity": 3
+    },
+    {
       "name": "Oscarbate Film Collective Presents: The All-Chicago Tenants Alliance Fundraiser",
       "venue": "Empty Bottle",
       "venue_url": "https://www.emptybottle.com",
@@ -2018,16 +1940,6 @@
       "spotify_url": "",
       "genres": [],
       "popularity": 0
-    },
-    {
-      "name": "Ric Wilson",
-      "venue": "Empty Bottle",
-      "venue_url": "https://www.emptybottle.com",
-      "show_url": "https://www.ticketweb.com/event/disco-dance-party-for-reggie-empty-bottle-tickets/15083233",
-      "date": "2026-12-26",
-      "spotify_url": "https://open.spotify.com/artist/34zbMuAgXxsgqnGXSxWvCR",
-      "genres": [],
-      "popularity": 42
     },
     {
       "name": "FREE MONDAY w/ Bursting / French Inhaler / Sour House / Palace Guard",
@@ -2085,16 +1997,6 @@
       "venue_url": "https://www.emptybottle.com",
       "show_url": "https://www.ticketweb.com/event/smithsmas-empty-bottle-tickets/15080783",
       "date": "2026-12-30",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "The Spits / Uranium Club",
-      "venue": "Empty Bottle",
-      "venue_url": "https://www.emptybottle.com",
-      "show_url": "https://www.ticketweb.com/event/the-spits-uranium-club-empty-bottle-tickets/14392594",
-      "date": "2026-12-31",
       "spotify_url": "",
       "genres": [],
       "popularity": 0
@@ -2250,6 +2152,16 @@
       "popularity": 0
     },
     {
+      "name": "Iron Years / Slow Riser / Shading the Sun",
+      "venue": "Empty Bottle",
+      "venue_url": "https://www.emptybottle.com",
+      "show_url": "https://www.ticketweb.com/event/iron-years-slow-riser-empty-bottle-tickets/15106793",
+      "date": "2027-01-26",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
+    },
+    {
       "name": "Sham / Frances Chang / The Maxwell Blast",
       "venue": "Empty Bottle",
       "venue_url": "https://www.emptybottle.com",
@@ -2366,7 +2278,7 @@
         "noise rock",
         "indie electronic"
       ],
-      "popularity": 34
+      "popularity": 35
     },
     {
       "name": "*SOLD OUT* Cowboy Hunters",
@@ -2428,6 +2340,16 @@
       "popularity": 38
     },
     {
+      "name": "Gwenifer Raymond",
+      "venue": "Empty Bottle",
+      "venue_url": "https://www.emptybottle.com",
+      "show_url": "https://www.ticketweb.com/event/gwenifer-raymond-beefheart-empty-bottle-tickets/15104603",
+      "date": "2027-04-11",
+      "spotify_url": "https://open.spotify.com/artist/2scavaz2jGMWRFULHoe5je",
+      "genres": [],
+      "popularity": 28
+    },
+    {
       "name": "Gyasi / Daisychain",
       "venue": "Empty Bottle",
       "venue_url": "https://www.emptybottle.com",
@@ -2438,16 +2360,14 @@
       "popularity": 0
     },
     {
-      "name": "Gatta Morta",
+      "name": "Gatta Morta / Shrineburner",
       "venue": "Empty Bottle",
       "venue_url": "https://www.emptybottle.com",
-      "show_url": "https://www.ticketweb.com/event/gatta-morta-empty-bottle-tickets/15095913",
+      "show_url": "https://www.ticketweb.com/event/gatta-morta-shrineburner-empty-bottle-tickets/15095913",
       "date": "2027-04-28",
-      "spotify_url": "https://open.spotify.com/artist/2sgOs9kQ7DRwFWxqQ65rKz",
-      "genres": [
-        "sludge metal"
-      ],
-      "popularity": 22
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
     },
     {
       "name": "Gyedu-Blay Ambolley",
@@ -2514,16 +2434,6 @@
       "popularity": 58
     },
     {
-      "name": "Foy Vance",
-      "venue": "Thalia Hall",
-      "venue_url": "https://www.thaliahallchicago.com",
-      "show_url": "https://www.ticketweb.com/event/foy-vance-world-tour-celebrating-thalia-hall-tickets/14114874",
-      "date": "2027-04-17",
-      "spotify_url": "https://open.spotify.com/artist/4bUqnkrDrb4f7rqmDR9yDu",
-      "genres": [],
-      "popularity": 57
-    },
-    {
       "name": "Anna Von Hausswolff",
       "venue": "Thalia Hall",
       "venue_url": "https://www.thaliahallchicago.com",
@@ -2532,7 +2442,8 @@
       "spotify_url": "https://open.spotify.com/artist/1eiXrvua27VlWgZ9kiaIn6",
       "genres": [
         "neofolk",
-        "drone"
+        "drone",
+        "art pop"
       ],
       "popularity": 44
     },
@@ -2545,6 +2456,16 @@
       "spotify_url": "https://open.spotify.com/artist/32aUoW94mJ7xTJI7fG0V1G",
       "genres": [],
       "popularity": 48
+    },
+    {
+      "name": "Foy Vance",
+      "venue": "Thalia Hall",
+      "venue_url": "https://www.thaliahallchicago.com",
+      "show_url": "https://www.ticketweb.com/event/foy-vance-world-tour-celebrating-thalia-hall-tickets/14114874",
+      "date": "2027-04-17",
+      "spotify_url": "https://open.spotify.com/artist/4bUqnkrDrb4f7rqmDR9yDu",
+      "genres": [],
+      "popularity": 57
     },
     {
       "name": "Dogpark",
@@ -2645,7 +2566,7 @@
       "date": "2027-01-27",
       "spotify_url": "https://open.spotify.com/artist/6HhV0jtMMK5HYnYgG0xgtz",
       "genres": [],
-      "popularity": 59
+      "popularity": 60
     },
     {
       "name": "Saba",
@@ -2666,6 +2587,18 @@
       "spotify_url": "https://open.spotify.com/artist/5ybU1P0ufoGH5CMclUKebd",
       "genres": [],
       "popularity": 56
+    },
+    {
+      "name": "JOHNNYSWIM",
+      "venue": "Thalia Hall",
+      "venue_url": "https://www.thaliahallchicago.com",
+      "show_url": "https://www.ticketweb.com/event/johnnyswim-one-day-thalia-hall-tickets/14426794",
+      "date": "2027-02-08",
+      "spotify_url": "https://open.spotify.com/artist/4igDSX1kgfWbVTDCywcBGm",
+      "genres": [
+        "folk pop"
+      ],
+      "popularity": 52
     },
     {
       "name": "Death From Above 1979",
@@ -2703,7 +2636,7 @@
       "genres": [
         "southern gothic"
       ],
-      "popularity": 53
+      "popularity": 52
     },
     {
       "name": "Hurray for the Riff Raff",
@@ -2717,16 +2650,6 @@
         "alt country"
       ],
       "popularity": 46
-    },
-    {
-      "name": "Hollyy - 6th Annual Hollyy-Days Celebration with Nico Segal",
-      "venue": "Thalia Hall",
-      "venue_url": "https://www.thaliahallchicago.com",
-      "show_url": "https://www.ticketweb.com/event/hollyy-6th-annual-thalia-hall-tickets/14300714",
-      "date": "2026-12-11",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
     },
     {
       "name": "Paul Woolford",
@@ -2763,29 +2686,7 @@
       "date": "2027-05-04",
       "spotify_url": "https://open.spotify.com/artist/4OTD2AbOu5iBqSWk3NfwG5",
       "genres": [],
-      "popularity": 57
-    },
-    {
-      "name": "JOHNNYSWIM",
-      "venue": "Thalia Hall",
-      "venue_url": "https://www.thaliahallchicago.com",
-      "show_url": "https://www.ticketweb.com/event/johnnyswim-one-day-thalia-hall-tickets/14426794",
-      "date": "2027-02-08",
-      "spotify_url": "https://open.spotify.com/artist/4igDSX1kgfWbVTDCywcBGm",
-      "genres": [
-        "folk pop"
-      ],
-      "popularity": 51
-    },
-    {
-      "name": "The Rock and Roll Playhouse",
-      "venue": "Thalia Hall",
-      "venue_url": "https://www.thaliahallchicago.com",
-      "show_url": "https://www.ticketweb.com/event/the-rock-and-roll-playhouse-thalia-hall-tickets/14409434",
-      "date": "2026-12-13",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
+      "popularity": 58
     },
     {
       "name": "Marc Scibilia",
@@ -2805,7 +2706,7 @@
       "date": "2027-02-09",
       "spotify_url": "https://open.spotify.com/artist/3K2zB87GZv1krx031en5VA",
       "genres": [],
-      "popularity": 66
+      "popularity": 67
     },
     {
       "name": "ericdoa",
@@ -3072,7 +2973,7 @@
         "noise rock",
         "indie electronic"
       ],
-      "popularity": 34
+      "popularity": 35
     },
     {
       "name": "SZN4: I Fear Tour",
@@ -3151,7 +3052,7 @@
       "date": "2027-05-10",
       "spotify_url": "https://open.spotify.com/artist/4ndHOxgaVPMt9xqdNzldgp",
       "genres": [],
-      "popularity": 52
+      "popularity": 53
     },
     {
       "name": "Sampa the Great",
@@ -3172,213 +3073,6 @@
       "spotify_url": "",
       "genres": [],
       "popularity": 0
-    },
-    {
-      "name": "Kathy Griffin: New Face, New Tour",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/kathy-griffin-new-face-new-tour-1378500",
-      "date": "2026-12-11",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "Havasi",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/havasi-1602083",
-      "date": "2026-12-20",
-      "spotify_url": "https://open.spotify.com/artist/4dc3pNr5IwjW7JfBM5Y4yF",
-      "genres": [],
-      "popularity": 36
-    },
-    {
-      "name": "Now Clap! Bob The Drag Queen's on Tour",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/now-clap-bob-the-drag-queens-on-tour-1664430",
-      "date": "2027-02-12",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "CURRENTS: OUR FATES LIE IN TANDEM",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/currents-our-fates-lie-in-tandem-1679509",
-      "date": "2027-02-27",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "Vacations",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/vacations-1642670",
-      "date": "2027-03-05",
-      "spotify_url": "https://open.spotify.com/artist/0U7iI0Dk4Ojvi17nZboNO4",
-      "genres": [],
-      "popularity": 71
-    },
-    {
-      "name": "Ashe: The Girl of Your Dreams Tour",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/ashe-the-girl-of-your-dreams-tour-1671935",
-      "date": "2027-03-07",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "Blue October: Foiled 20th Anniversary World Tour",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/blue-october-1438440",
-      "date": "2027-03-11",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "Skillet - After The Storm Tour with Pop Evil and Heal The Hurt",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/skillet-after-the-storm-tour-with-pop-evil-and-heal-the-hurt-1724286",
-      "date": "2027-03-12",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "The Mary Wallopers",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/the-mary-wallopers-1551451",
-      "date": "2027-03-13",
-      "spotify_url": "https://open.spotify.com/artist/7aLfd5azGVKmim6H38mZk2",
-      "genres": [
-        "celtic punk",
-        "celtic"
-      ],
-      "popularity": 50
-    },
-    {
-      "name": "Silversun Pickups",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/silversun-pickups-1680074",
-      "date": "2027-03-16",
-      "spotify_url": "https://open.spotify.com/artist/6qyi8X6MdP1lu6B1K6yh3h",
-      "genres": [],
-      "popularity": 59
-    },
-    {
-      "name": "Akira Yamaoka",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/akira-yamaoka-1689095",
-      "date": "2027-03-27",
-      "spotify_url": "https://open.spotify.com/artist/6f7UIM59MQy6y0bJmQcRNe",
-      "genres": [
-        "japanese vgm"
-      ],
-      "popularity": 62
-    },
-    {
-      "name": "STARSET \u2013  t h e [r e v e l a t 1 0 n s] t 0 u r",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/starset-t-h-e-r-e-v-e-l-a-t-1-0-n-s-t-0-u-r-1733954",
-      "date": "2027-04-01",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "Lambrini Girls: No Refunds Tour with support from Sprints",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/lambrini-girls-1637083",
-      "date": "2027-04-02",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "MST3K LIVE: THE RETURNEN-ING",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/mst3k-live-the-returnening-1704415",
-      "date": "2027-04-04",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "Brit Floyd Animals 50 World Tour 2027",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/brit-floyd-animals-50-world-tour-2027-1608394",
-      "date": "2027-04-10",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "The Wombats",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/the-wombats-1659840",
-      "date": "2027-05-04",
-      "spotify_url": "https://open.spotify.com/artist/0Ya43ZKWHTKkAbkoJJkwIB",
-      "genres": [
-        "indie"
-      ],
-      "popularity": 63
-    },
-    {
-      "name": "Two Door Cinema Club \u2013 Tourist History 15th Anniversary Tour",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/two-door-cinema-club-tourist-history-15th-anniversary-tour-1674899",
-      "date": "2027-05-06",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "Ocean Alley North America \u201927",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/ocean-alley-north-america-27-1674894",
-      "date": "2027-05-14",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
-    },
-    {
-      "name": "Angus & Julia Stone",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/angus-julia-stone-1690370",
-      "date": "2027-05-20",
-      "spotify_url": "https://open.spotify.com/artist/4tvKz56Tr39bkhcQUTO0Xr",
-      "genres": [],
-      "popularity": 66
-    },
-    {
-      "name": "Valery Meladze",
-      "venue": "Riviera",
-      "venue_url": "https://www.rivieratheatre.com/events",
-      "show_url": "https://www.jamusa.com/events/detail/valeriy-meladze-1399818",
-      "date": "2027-05-23",
-      "spotify_url": "https://open.spotify.com/artist/2igtm1MhKEpmG3PzToJT40",
-      "genres": [],
-      "popularity": 56
     },
     {
       "name": "Dashboard Confessional",
@@ -3404,6 +3098,16 @@
       "popularity": 76
     },
     {
+      "name": "Nothing But Thieves",
+      "venue": "Salt Shed",
+      "venue_url": "https://www.saltshedchicago.com/home#shows",
+      "show_url": "https://www.ticketmaster.com/nothing-but-thieves-the-stray-dogs-chicago-illinois-04-12-2027/event/040064B836E9D942",
+      "date": "2027-04-12",
+      "spotify_url": "https://open.spotify.com/artist/1kDGbuxWknIKx4FlgWxiSp",
+      "genres": [],
+      "popularity": 69
+    },
+    {
       "name": "CHVRCHES",
       "venue": "Salt Shed",
       "venue_url": "https://www.saltshedchicago.com/home#shows",
@@ -3413,17 +3117,7 @@
       "genres": [
         "synthpop"
       ],
-      "popularity": 65
-    },
-    {
-      "name": "Nothing But Thieves",
-      "venue": "Salt Shed",
-      "venue_url": "https://www.saltshedchicago.com/home#shows",
-      "show_url": "https://www.ticketmaster.com/nothing-but-thieves-the-stray-dogs-chicago-illinois-04-12-2027/event/040064B836E9D942",
-      "date": "2027-04-12",
-      "spotify_url": "https://open.spotify.com/artist/1kDGbuxWknIKx4FlgWxiSp",
-      "genres": [],
-      "popularity": 69
+      "popularity": 64
     },
     {
       "name": "Warren Zeiders",
@@ -3504,16 +3198,6 @@
       "popularity": 62
     },
     {
-      "name": "Twinsick",
-      "venue": "Salt Shed",
-      "venue_url": "https://www.saltshedchicago.com/home#shows",
-      "show_url": "https://www.ticketmaster.com/twinsicks-good-company-2027-chicago-illinois-01-22-2027/event/0400652E2DF645D6",
-      "date": "2027-01-22",
-      "spotify_url": "https://open.spotify.com/artist/4WfO14YgktUYkdLMrHgTeF",
-      "genres": [],
-      "popularity": 58
-    },
-    {
       "name": "Beirut",
       "venue": "Salt Shed",
       "venue_url": "https://www.saltshedchicago.com/home#shows",
@@ -3525,6 +3209,26 @@
         "indie folk"
       ],
       "popularity": 57
+    },
+    {
+      "name": "Chelsea Cutler",
+      "venue": "Salt Shed",
+      "venue_url": "https://www.saltshedchicago.com/home#shows",
+      "show_url": "https://www.ticketmaster.com/chelsea-cutler-is-this-the-end-chicago-illinois-02-19-2027/event/0400653CD08BB5AB",
+      "date": "2027-02-19",
+      "spotify_url": "https://open.spotify.com/artist/5JMLG56F1X5mFmWNmS0iAp",
+      "genres": [],
+      "popularity": 64
+    },
+    {
+      "name": "Twinsick",
+      "venue": "Salt Shed",
+      "venue_url": "https://www.saltshedchicago.com/home#shows",
+      "show_url": "https://www.ticketmaster.com/twinsicks-good-company-2027-chicago-illinois-01-22-2027/event/0400652E2DF645D6",
+      "date": "2027-01-22",
+      "spotify_url": "https://open.spotify.com/artist/4WfO14YgktUYkdLMrHgTeF",
+      "genres": [],
+      "popularity": 58
     },
     {
       "name": "Meshuggah",
@@ -3542,26 +3246,6 @@
         "mathcore"
       ],
       "popularity": 58
-    },
-    {
-      "name": "Chelsea Cutler",
-      "venue": "Salt Shed",
-      "venue_url": "https://www.saltshedchicago.com/home#shows",
-      "show_url": "https://www.ticketmaster.com/chelsea-cutler-is-this-the-end-chicago-illinois-02-19-2027/event/0400653CD08BB5AB",
-      "date": "2027-02-19",
-      "spotify_url": "https://open.spotify.com/artist/5JMLG56F1X5mFmWNmS0iAp",
-      "genres": [],
-      "popularity": 64
-    },
-    {
-      "name": "Lola Young",
-      "venue": "Salt Shed",
-      "venue_url": "https://www.saltshedchicago.com/home#shows",
-      "show_url": "https://www.ticketmaster.com/lola-young-everything-begins-chicago-illinois-04-20-2027/event/0400654292006697",
-      "date": "2027-04-20",
-      "spotify_url": "https://open.spotify.com/artist/67FB4n52MgexGQIG8s0yUH",
-      "genres": [],
-      "popularity": 76
     },
     {
       "name": "Circa Survive",
@@ -3586,6 +3270,16 @@
       "spotify_url": "",
       "genres": [],
       "popularity": 0
+    },
+    {
+      "name": "Lola Young",
+      "venue": "Salt Shed",
+      "venue_url": "https://www.saltshedchicago.com/home#shows",
+      "show_url": "https://www.ticketmaster.com/lola-young-everything-begins-chicago-illinois-04-20-2027/event/0400654292006697",
+      "date": "2027-04-20",
+      "spotify_url": "https://open.spotify.com/artist/67FB4n52MgexGQIG8s0yUH",
+      "genres": [],
+      "popularity": 76
     },
     {
       "name": "Cory Wong",
@@ -3702,7 +3396,7 @@
       "date": "2027-03-28",
       "spotify_url": "https://open.spotify.com/artist/5VwCIS8jdx9ZHjApLFNrTZ",
       "genres": [],
-      "popularity": 56
+      "popularity": 57
     },
     {
       "name": "MERSIV",
@@ -3718,6 +3412,20 @@
       "popularity": 47
     },
     {
+      "name": "Ed Maverick",
+      "venue": "Salt Shed",
+      "venue_url": "https://www.saltshedchicago.com/home#shows",
+      "show_url": "https://www.ticketmaster.com/ed-maverick-saery-tour-chicago-illinois-11-02-2027/event/0400658AC4BB5BAF",
+      "date": "2027-11-02",
+      "spotify_url": "https://open.spotify.com/artist/3JSSjGYcIkgsrz7892CelT",
+      "genres": [
+        "mexican indie",
+        "latin folk",
+        "latin indie"
+      ],
+      "popularity": 72
+    },
+    {
       "name": "Fontaines D.C.",
       "venue": "Salt Shed",
       "venue_url": "https://www.saltshedchicago.com/home#shows",
@@ -3728,16 +3436,6 @@
         "post-punk"
       ],
       "popularity": 81
-    },
-    {
-      "name": "Mt. Joy",
-      "venue": "Salt Shed",
-      "venue_url": "https://www.saltshedchicago.com/home#shows",
-      "show_url": "https://www.ticketmaster.com/xrt-presents-mt-joy-chicago-illinois-08-21-2027/event/04006579ECCE9E56",
-      "date": "2027-08-21",
-      "spotify_url": "https://open.spotify.com/artist/69tiO1fG8VWduDl3ji2qhI",
-      "genres": [],
-      "popularity": 69
     },
     {
       "name": "Jason Isbell and the 400 Unit",
@@ -3753,6 +3451,16 @@
       "popularity": 54
     },
     {
+      "name": "Mt. Joy",
+      "venue": "Salt Shed",
+      "venue_url": "https://www.saltshedchicago.com/home#shows",
+      "show_url": "https://www.ticketmaster.com/xrt-presents-mt-joy-chicago-illinois-08-21-2027/event/04006579ECCE9E56",
+      "date": "2027-08-21",
+      "spotify_url": "https://open.spotify.com/artist/69tiO1fG8VWduDl3ji2qhI",
+      "genres": [],
+      "popularity": 69
+    },
+    {
       "name": "Yacht Rock Revue",
       "venue": "Salt Shed",
       "venue_url": "https://www.saltshedchicago.com/home#shows",
@@ -3765,26 +3473,6 @@
       "popularity": 27
     },
     {
-      "name": "Dr. Dog",
-      "venue": "Salt Shed",
-      "venue_url": "https://www.saltshedchicago.com/home#shows",
-      "show_url": "https://www.ticketmaster.com/an-evening-with-dr-dog-chicago-illinois-06-03-2027/event/0400656AFC26E829",
-      "date": "2027-06-03",
-      "spotify_url": "https://open.spotify.com/artist/4mLJ3XfOM5FPjSAWdQ2Jk7",
-      "genres": [],
-      "popularity": 65
-    },
-    {
-      "name": "FKJ",
-      "venue": "Salt Shed",
-      "venue_url": "https://www.saltshedchicago.com/home#shows",
-      "show_url": "https://www.ticketmaster.com/fkj-tyber-tour-chicago-illinois-05-27-2027/event/040064BDB06AB5DC",
-      "date": "2027-05-27",
-      "spotify_url": "https://open.spotify.com/artist/2FwDTncULUnmANIh7qKa5z",
-      "genres": [],
-      "popularity": 68
-    },
-    {
       "name": "Warm Love Cool Dreams",
       "venue": "Salt Shed",
       "venue_url": "https://www.saltshedchicago.com/home#shows",
@@ -3793,6 +3481,16 @@
       "spotify_url": "",
       "genres": [],
       "popularity": 0
+    },
+    {
+      "name": "Dr. Dog",
+      "venue": "Salt Shed",
+      "venue_url": "https://www.saltshedchicago.com/home#shows",
+      "show_url": "https://www.ticketmaster.com/an-evening-with-dr-dog-chicago-illinois-06-03-2027/event/0400656AFC26E829",
+      "date": "2027-06-03",
+      "spotify_url": "https://open.spotify.com/artist/4mLJ3XfOM5FPjSAWdQ2Jk7",
+      "genres": [],
+      "popularity": 65
     },
     {
       "name": "Madness",
@@ -3807,6 +3505,16 @@
       "popularity": 62
     },
     {
+      "name": "FKJ",
+      "venue": "Salt Shed",
+      "venue_url": "https://www.saltshedchicago.com/home#shows",
+      "show_url": "https://www.ticketmaster.com/fkj-tyber-tour-chicago-illinois-05-27-2027/event/040064BDB06AB5DC",
+      "date": "2027-05-27",
+      "spotify_url": "https://open.spotify.com/artist/2FwDTncULUnmANIh7qKa5z",
+      "genres": [],
+      "popularity": 68
+    },
+    {
       "name": "The Teskey Brothers",
       "venue": "Salt Shed",
       "venue_url": "https://www.saltshedchicago.com/home#shows",
@@ -3819,28 +3527,6 @@
         "blues"
       ],
       "popularity": 64
-    },
-    {
-      "name": "Montell Fish",
-      "venue": "Metro",
-      "venue_url": "https://metrochicago.com/events/",
-      "show_url": "https://metrochicago.com/event/montell-fish-the-nest-tour/metro-chicago/chicago-illinois/",
-      "date": "2027-12-11",
-      "spotify_url": "https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2",
-      "genres": [
-        "christian lo-fi"
-      ],
-      "popularity": 74
-    },
-    {
-      "name": "Hot in Herre",
-      "venue": "Metro",
-      "venue_url": "https://metrochicago.com/events/",
-      "show_url": "https://metrochicago.com/event/hot-in-herre-2000s-dance-party-3/metro-chicago/chicago-illinois/",
-      "date": "2026-12-12",
-      "spotify_url": "",
-      "genres": [],
-      "popularity": 0
     },
     {
       "name": "Nocturna",
@@ -3926,7 +3612,7 @@
         "drone metal",
         "metal"
       ],
-      "popularity": 41
+      "popularity": 40
     },
     {
       "name": "Can&#8217;t Feel My Face",
@@ -4001,7 +3687,7 @@
       "date": "2027-02-18",
       "spotify_url": "https://open.spotify.com/artist/14apS9tKI3K30GK92BNQUL",
       "genres": [],
-      "popularity": 58
+      "popularity": 57
     },
     {
       "name": "The Flaming Lips",
@@ -4036,7 +3722,7 @@
         "midwest emo",
         "indie punk"
       ],
-      "popularity": 40
+      "popularity": 39
     },
     {
       "name": "Michael Shannon",
@@ -4245,19 +3931,7 @@
         "deathrock",
         "ebm"
       ],
-      "popularity": 48
-    },
-    {
-      "name": "Honey Revenge",
-      "venue": "Bottom Lounge",
-      "venue_url": "https://bottomlounge.com/events/",
-      "show_url": "https://www.ticketweb.com/event/honey-revenge-x-dead-poet-bottom-lounge-tickets/14335174",
-      "date": "2026-12-11",
-      "spotify_url": "https://open.spotify.com/artist/1DHMgO3IIYSYPJ6CFyDYnK",
-      "genres": [
-        "pop punk"
-      ],
-      "popularity": 55
+      "popularity": 47
     },
     {
       "name": "Jack Kays, Willowake, Dear Cincinnati",
@@ -4320,6 +3994,16 @@
       "popularity": 52
     },
     {
+      "name": "Saxsquatch",
+      "venue": "Bottom Lounge",
+      "venue_url": "https://bottomlounge.com/events/",
+      "show_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7o7A",
+      "date": "2027-02-12",
+      "spotify_url": "https://open.spotify.com/artist/0rsyQklwpBiAvkeXbnFB1t",
+      "genres": [],
+      "popularity": 39
+    },
+    {
       "name": "Tate Butts",
       "venue": "Bottom Lounge",
       "venue_url": "https://bottomlounge.com/events/",
@@ -4334,16 +4018,6 @@
       "popularity": 53
     },
     {
-      "name": "Saxsquatch",
-      "venue": "Bottom Lounge",
-      "venue_url": "https://bottomlounge.com/events/",
-      "show_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7o7A",
-      "date": "2027-02-12",
-      "spotify_url": "https://open.spotify.com/artist/0rsyQklwpBiAvkeXbnFB1t",
-      "genres": [],
-      "popularity": 39
-    },
-    {
       "name": "Stella Lefty",
       "venue": "Aragon Ballroom",
       "venue_url": "https://www.aragonballroomchicago.com/shows",
@@ -4351,7 +4025,7 @@
       "date": "2027-02-20",
       "spotify_url": "https://open.spotify.com/artist/6hp2uD84OrQ3u3ukmTjLz2",
       "genres": [],
-      "popularity": 78
+      "popularity": 77
     },
     {
       "name": "2hollis",
@@ -4377,18 +4051,6 @@
       "popularity": 81
     },
     {
-      "name": "Saint Levant",
-      "venue": "Aragon Ballroom",
-      "venue_url": "https://www.aragonballroomchicago.com/shows",
-      "show_url": "https://www.ticketmaster.com/saint-levant-afandi-world-tour-chicago-illinois-04-03-2027/event/04006519BDD9C98A",
-      "date": "2027-04-03",
-      "spotify_url": "https://open.spotify.com/artist/5ZZsFnpO7frU8h5xH1wtjT",
-      "genres": [
-        "arabic hip hop"
-      ],
-      "popularity": 71
-    },
-    {
       "name": "Polyphia",
       "venue": "Aragon Ballroom",
       "venue_url": "https://www.aragonballroomchicago.com/shows",
@@ -4409,36 +4071,23 @@
       "venue_url": "https://www.aragonballroomchicago.com/shows",
       "show_url": "https://www.ticketmaster.com/president-live-across-north-america-2027-chicago-illinois-04-09-2027/event/040065650A69DEB2",
       "date": "2027-04-09",
-      "spotify_url": "https://open.spotify.com/artist/1lZvg4fNAqHoj6I9N8naBM",
+      "spotify_url": "https://open.spotify.com/artist/40nPYop0FOD9Syyu5y4dAU",
       "genres": [
-        "grunge",
-        "alternative rock"
+        "metalcore"
       ],
-      "popularity": 58
+      "popularity": 66
     },
     {
-      "name": "FLO",
+      "name": "Saint Levant",
       "venue": "Aragon Ballroom",
       "venue_url": "https://www.aragonballroomchicago.com/shows",
-      "show_url": "https://www.ticketmaster.com/flo-therapy-at-the-club-tour-chicago-illinois-02-19-2027/event/0400653CD0C1B5F2",
-      "date": "2027-02-19",
-      "spotify_url": "https://open.spotify.com/artist/1moxjboGR7GNWYIMWsRjgG",
+      "show_url": "https://www.ticketmaster.com/saint-levant-afandi-world-tour-chicago-illinois-04-03-2027/event/04006519BDD9C98A",
+      "date": "2027-04-03",
+      "spotify_url": "https://open.spotify.com/artist/5ZZsFnpO7frU8h5xH1wtjT",
       "genres": [
-        "baroque pop"
+        "arabic hip hop"
       ],
-      "popularity": 79
-    },
-    {
-      "name": "Meek Mill",
-      "venue": "Aragon Ballroom",
-      "venue_url": "https://www.aragonballroomchicago.com/shows",
-      "show_url": "https://www.ticketmaster.com/meek-mill-dream-chasers-nights-chicago-illinois-12-18-2026/event/0400654F0E9BE139",
-      "date": "2026-12-18",
-      "spotify_url": "https://open.spotify.com/artist/20sxb77xiYeusSH8cVdatc",
-      "genres": [
-        "rap"
-      ],
-      "popularity": 77
+      "popularity": 71
     },
     {
       "name": "Poison the Well",
@@ -4456,6 +4105,30 @@
         "melodic hardcore"
       ],
       "popularity": 46
+    },
+    {
+      "name": "Meek Mill",
+      "venue": "Aragon Ballroom",
+      "venue_url": "https://www.aragonballroomchicago.com/shows",
+      "show_url": "https://www.ticketmaster.com/meek-mill-dream-chasers-nights-chicago-illinois-12-18-2026/event/0400654F0E9BE139",
+      "date": "2026-12-18",
+      "spotify_url": "https://open.spotify.com/artist/20sxb77xiYeusSH8cVdatc",
+      "genres": [
+        "rap"
+      ],
+      "popularity": 77
+    },
+    {
+      "name": "FLO",
+      "venue": "Aragon Ballroom",
+      "venue_url": "https://www.aragonballroomchicago.com/shows",
+      "show_url": "https://www.ticketmaster.com/flo-therapy-at-the-club-tour-chicago-illinois-02-19-2027/event/0400653CD0C1B5F2",
+      "date": "2027-02-19",
+      "spotify_url": "https://open.spotify.com/artist/1moxjboGR7GNWYIMWsRjgG",
+      "genres": [
+        "baroque pop"
+      ],
+      "popularity": 79
     },
     {
       "name": "ALLEYCVT",
@@ -4483,6 +4156,19 @@
         "darkwave"
       ],
       "popularity": 56
+    },
+    {
+      "name": "Dei V",
+      "venue": "Aragon Ballroom",
+      "venue_url": "https://www.aragonballroomchicago.com/shows",
+      "show_url": "https://www.ticketmaster.com/dei-v-flavorz-pack-tour-chicago-illinois-03-11-2027/event/040065841BB1BB91",
+      "date": "2027-03-11",
+      "spotify_url": "https://open.spotify.com/artist/2YRyPiW98bpkARAS4B3OQP",
+      "genres": [
+        "trap latino",
+        "urbano latino"
+      ],
+      "popularity": 80
     },
     {
       "name": "U2",
@@ -4532,17 +4218,17 @@
       "popularity": 87
     },
     {
-      "name": "Fall Out Boy",
+      "name": "Zach Bryan",
       "venue": "Soldier Field",
       "venue_url": "https://www.soldierfield.com/events",
-      "show_url": "https://www.ticketmaster.com/fall-out-boy-twilight-of-the-chicago-illinois-07-24-2027/event/0400656696555743",
-      "date": "2027-07-24",
-      "spotify_url": "https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX",
+      "show_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7PvJ",
+      "date": "2027-05-07",
+      "spotify_url": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2",
       "genres": [
-        "emo",
-        "pop punk"
+        "country",
+        "red dirt"
       ],
-      "popularity": 82
+      "popularity": 88
     },
     {
       "name": "Bon Jovi",
@@ -4557,17 +4243,17 @@
       "popularity": 81
     },
     {
-      "name": "Zach Bryan",
+      "name": "Fall Out Boy",
       "venue": "Soldier Field",
       "venue_url": "https://www.soldierfield.com/events",
-      "show_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7PvJ",
-      "date": "2027-05-07",
-      "spotify_url": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2",
+      "show_url": "https://www.ticketmaster.com/fall-out-boy-twilight-of-the-chicago-illinois-07-24-2027/event/0400656696555743",
+      "date": "2027-07-24",
+      "spotify_url": "https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX",
       "genres": [
-        "country",
-        "red dirt"
+        "emo",
+        "pop punk"
       ],
-      "popularity": 88
+      "popularity": 82
     },
     {
       "name": "Slipknot",
@@ -4639,26 +4325,18 @@
       "popularity": 0
     },
     {
-      "name": "Slayyyter",
+      "name": "Def Leppard",
       "venue": "United Center",
       "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-chicago-illinois-07-01-2027/event/04006554CF8ABF4E",
-      "date": "2027-07-01",
-      "spotify_url": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC",
+      "show_url": "https://www.ticketmaster.com/def-leppard-and-goo-goo-dolls-chicago-illinois-03-25-2027/event/0400654313EDF414",
+      "date": "2027-03-25",
+      "spotify_url": "https://open.spotify.com/artist/6H1RjVyNruCmrBEWRbD0VZ",
       "genres": [
-        "hyperpop"
+        "glam metal",
+        "glam rock",
+        "classic rock"
       ],
-      "popularity": 80
-    },
-    {
-      "name": "KATSEYE",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/katseye-the-wildworld-tour-chicago-illinois-01-06-2027/event/040064ABAC947B12",
-      "date": "2027-01-06",
-      "spotify_url": "https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn",
-      "genres": [],
-      "popularity": 86
+      "popularity": 74
     },
     {
       "name": "Calvin Harris",
@@ -4673,18 +4351,14 @@
       "popularity": 88
     },
     {
-      "name": "Def Leppard",
+      "name": "KATSEYE",
       "venue": "United Center",
       "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/def-leppard-and-goo-goo-dolls-chicago-illinois-03-25-2027/event/0400654313EDF414",
-      "date": "2027-03-25",
-      "spotify_url": "https://open.spotify.com/artist/6H1RjVyNruCmrBEWRbD0VZ",
-      "genres": [
-        "glam metal",
-        "glam rock",
-        "classic rock"
-      ],
-      "popularity": 74
+      "show_url": "https://www.ticketmaster.com/katseye-the-wildworld-tour-chicago-illinois-01-06-2027/event/040064ABAC947B12",
+      "date": "2027-01-06",
+      "spotify_url": "https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn",
+      "genres": [],
+      "popularity": 86
     },
     {
       "name": "Gracie Abrams",
@@ -4717,19 +4391,6 @@
       "popularity": 74
     },
     {
-      "name": "Feid",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/feid-ferxxo-the-green-star-tour-chicago-illinois-03-18-2027/event/04006562DB9A783D",
-      "date": "2027-03-18",
-      "spotify_url": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo",
-      "genres": [
-        "reggaeton",
-        "urbano latino"
-      ],
-      "popularity": 89
-    },
-    {
       "name": "Nickelback",
       "venue": "United Center",
       "venue_url": "https://www.unitedcenter.com/events/",
@@ -4741,6 +4402,19 @@
         "rock"
       ],
       "popularity": 82
+    },
+    {
+      "name": "Feid",
+      "venue": "United Center",
+      "venue_url": "https://www.unitedcenter.com/events/",
+      "show_url": "https://www.ticketmaster.com/feid-ferxxo-the-green-star-tour-chicago-illinois-03-18-2027/event/04006562DB9A783D",
+      "date": "2027-03-18",
+      "spotify_url": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo",
+      "genres": [
+        "reggaeton",
+        "urbano latino"
+      ],
+      "popularity": 89
     },
     {
       "name": "Windy City Smokeout",
@@ -4792,6 +4466,18 @@
       "popularity": 88
     },
     {
+      "name": "Slayyyter",
+      "venue": "United Center",
+      "venue_url": "https://www.unitedcenter.com/events/",
+      "show_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-chicago-illinois-07-01-2027/event/04006554CF8ABF4E",
+      "date": "2027-07-01",
+      "spotify_url": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC",
+      "genres": [
+        "hyperpop"
+      ],
+      "popularity": 80
+    },
+    {
       "name": "Lizzy McAlpine",
       "venue": "United Center",
       "venue_url": "https://www.unitedcenter.com/events/",
@@ -4799,7 +4485,7 @@
       "date": "2027-06-29",
       "spotify_url": "https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS",
       "genres": [],
-      "popularity": 79
+      "popularity": 78
     },
     {
       "name": "KPop Demon Hunters",
@@ -4830,6 +4516,18 @@
       "popularity": 82
     },
     {
+      "name": "Fantasia",
+      "venue": "United Center",
+      "venue_url": "https://www.unitedcenter.com/events/",
+      "show_url": "https://www.ticketmaster.com/fantasia-anthony-hamilton-october-london-the-chicago-illinois-05-14-2027/event/04006536FA6FE196",
+      "date": "2027-05-14",
+      "spotify_url": "https://open.spotify.com/artist/7xAcVHPiirnUqfdqo0USb1",
+      "genres": [
+        "r&b"
+      ],
+      "popularity": 60
+    },
+    {
       "name": "Cleo Sol",
       "venue": "United Center",
       "venue_url": "https://www.unitedcenter.com/events/",
@@ -4842,18 +4540,6 @@
         "uk r&b"
       ],
       "popularity": 68
-    },
-    {
-      "name": "Fantasia",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/fantasia-anthony-hamilton-october-london-the-chicago-illinois-05-14-2027/event/04006536FA6FE196",
-      "date": "2027-05-14",
-      "spotify_url": "https://open.spotify.com/artist/7xAcVHPiirnUqfdqo0USb1",
-      "genres": [
-        "r&b"
-      ],
-      "popularity": 60
     }
   ]
 }
