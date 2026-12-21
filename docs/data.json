@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:34:17Z",
+  "updated": "2026-12-21T20:44:19Z",
   "artists": [
     {
       "name": "MIRIAH",
@@ -3109,6 +3109,58 @@
       "popularity": 0
     },
     {
+      "name": "Chronic",
+      "venue": "Subterranean",
+      "venue_url": "https://www.subt.net",
+      "show_url": "https://www.songkick.com/concerts/43567222-chronic-at-subterranean?utm_medium=organic&utm_source=microformat",
+      "date": "2026-12-27",
+      "spotify_url": "https://open.spotify.com/artist/0tyarPEQ7vB99LvBbDrd2r",
+      "genres": [
+        "rap rock"
+      ],
+      "popularity": 28
+    },
+    {
+      "name": "Broken Demeanor",
+      "venue": "Subterranean",
+      "venue_url": "https://www.subt.net",
+      "show_url": "https://www.songkick.com/concerts/43555490-broken-demeanor-at-subterranean?utm_medium=organic&utm_source=microformat",
+      "date": "2027-01-02",
+      "spotify_url": "https://open.spotify.com/artist/3tD49PZgta2oJpgSwKfACz",
+      "genres": [],
+      "popularity": 8
+    },
+    {
+      "name": "The 1-800's",
+      "venue": "Subterranean",
+      "venue_url": "https://www.subt.net",
+      "show_url": "https://www.songkick.com/concerts/43492061-1800s-at-subterranean?utm_medium=organic&utm_source=microformat",
+      "date": "2027-01-02",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
+    },
+    {
+      "name": "Morning Silk",
+      "venue": "Subterranean",
+      "venue_url": "https://www.subt.net",
+      "show_url": "https://www.songkick.com/concerts/43527967-morning-silk-at-subterranean?utm_medium=organic&utm_source=microformat",
+      "date": "2027-01-07",
+      "spotify_url": "https://open.spotify.com/artist/4tyiJFCv1MuTzfykbK0q7A",
+      "genres": [],
+      "popularity": 43
+    },
+    {
+      "name": "Emo Nite",
+      "venue": "Subterranean",
+      "venue_url": "https://www.subt.net",
+      "show_url": "https://www.songkick.com/concerts/43564320-emo-nite-at-subterranean?utm_medium=organic&utm_source=microformat",
+      "date": "2027-01-08",
+      "spotify_url": "https://open.spotify.com/artist/5yLt3AwPEISSiNTpdDPbDU",
+      "genres": [],
+      "popularity": 13
+    },
+    {
       "name": "Dashboard Confessional",
       "venue": "Salt Shed",
       "venue_url": "https://www.saltshedchicago.com/home#shows",
@@ -4192,374 +4244,478 @@
       "popularity": 74
     },
     {
-      "name": "U2",
-      "venue": "Soldier Field",
-      "venue_url": "https://www.soldierfield.com/events",
-      "show_url": "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-chicago-illinois-09-03-2027/event/04006574E5C2F911",
-      "date": "2027-09-03",
-      "spotify_url": "https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ",
-      "genres": [
-        "rock"
-      ],
-      "popularity": 82
-    },
-    {
-      "name": "Harry Styles",
-      "venue": "Soldier Field",
-      "venue_url": "https://www.soldierfield.com/events",
-      "show_url": "https://www.ticketmaster.com/harry-styles-together-together-chicago-illinois-05-28-2027/event/04006529DEBBFB7C",
-      "date": "2027-05-28",
-      "spotify_url": "https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3",
-      "genres": [],
-      "popularity": 88
-    },
-    {
-      "name": "Kenny Chesney",
-      "venue": "Soldier Field",
-      "venue_url": "https://www.soldierfield.com/events",
-      "show_url": "https://www.ticketmaster.com/kenny-chesney-the-original-vibe-room-chicago-illinois-06-26-2027/event/0400652251122EB9",
-      "date": "2027-06-26",
-      "spotify_url": "https://open.spotify.com/artist/3grHWM9bx2E9vwJCdlRv9O",
-      "genres": [
-        "country"
-      ],
-      "popularity": 72
-    },
-    {
-      "name": "Stray Kids",
-      "venue": "Soldier Field",
-      "venue_url": "https://www.soldierfield.com/events",
-      "show_url": "https://www.ticketmaster.com/stray-kids-world-tour-run-it-chicago-illinois-06-18-2027/event/04006563DBD6842E",
-      "date": "2027-06-18",
-      "spotify_url": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE",
-      "genres": [
-        "k-pop",
-        "noise music"
-      ],
-      "popularity": 86
-    },
-    {
-      "name": "Bon Jovi",
-      "venue": "Soldier Field",
-      "venue_url": "https://www.soldierfield.com/events",
-      "show_url": "https://www.ticketmaster.com/bon-jovi-forever-tour-chicago-illinois-07-21-2027/event/0400654F198CBFFB",
-      "date": "2027-07-21",
-      "spotify_url": "https://open.spotify.com/artist/58lV9VcRSjABbAbfWS6skp",
-      "genres": [
-        "glam metal",
-        "rock"
-      ],
-      "popularity": 81
-    },
-    {
-      "name": "Fall Out Boy",
-      "venue": "Soldier Field",
-      "venue_url": "https://www.soldierfield.com/events",
-      "show_url": "https://www.ticketmaster.com/fall-out-boy-twilight-of-the-chicago-illinois-07-24-2027/event/0400656696555743",
-      "date": "2027-07-24",
-      "spotify_url": "https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX",
-      "genres": [
-        "emo",
-        "pop punk"
-      ],
-      "popularity": 82
-    },
-    {
-      "name": "Slipknot",
-      "venue": "Soldier Field",
-      "venue_url": "https://www.soldierfield.com/events",
-      "show_url": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-chicago-illinois-07-25-2027/event/04006537948E6BC3",
-      "date": "2027-07-25",
-      "spotify_url": "https://open.spotify.com/artist/05fG473iIaoy82BF1aGhL8",
-      "genres": [
-        "nu metal",
-        "metal",
-        "alternative metal",
-        "rap metal",
-        "heavy metal"
-      ],
-      "popularity": 81
-    },
-    {
-      "name": "Zach Bryan",
-      "venue": "Soldier Field",
-      "venue_url": "https://www.soldierfield.com/events",
-      "show_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7PvJ",
-      "date": "2027-05-07",
-      "spotify_url": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2",
-      "genres": [
-        "country",
-        "red dirt"
-      ],
-      "popularity": 88
-    },
-    {
-      "name": "Forrest Frank",
-      "venue": "Wrigley Field",
-      "venue_url": "https://www.wrigleyfield.com/concerts",
-      "show_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVqs",
-      "date": "2027-07-27",
-      "spotify_url": "https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ",
-      "genres": [
-        "christian",
-        "christian pop",
-        "christian hip hop",
-        "worship",
-        "christian lo-fi",
-        "christian r&b"
-      ],
-      "popularity": 78
-    },
-    {
-      "name": "Two Friends",
-      "venue": "Northerly Island",
-      "venue_url": "https://www.huntingtonbankpavilion.com",
-      "show_url": "https://www.ticketmaster.com/two-friends-present-big-bootie-land-chicago-illinois-05-15-2027/event/04006532EEA6D308",
-      "date": "2027-05-15",
-      "spotify_url": "https://open.spotify.com/artist/44Ewva5aHOX00EwaX2D2mh",
-      "genres": [],
-      "popularity": 58
-    },
-    {
-      "name": "Papa Roach",
-      "venue": "Northerly Island",
-      "venue_url": "https://www.huntingtonbankpavilion.com",
-      "show_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-chicago-illinois-06-08-2027/event/0400654AE89492BA",
-      "date": "2027-06-08",
-      "spotify_url": "https://open.spotify.com/artist/4RddZ3iHvSpGV4dvATac9X",
-      "genres": [
-        "nu metal",
-        "rap metal",
-        "alternative metal",
-        "rap rock"
-      ],
-      "popularity": 76
-    },
-    {
-      "name": "2027 PREMIUM SEASON TICKETS WAITLIST",
-      "venue": "Northerly Island",
-      "venue_url": "https://www.huntingtonbankpavilion.com",
-      "show_url": "https://premium.livenation.com/venue/huntington-bank-pavilion-at-northerly-island",
-      "date": "2027-12-31",
+      "name": "Do-It-Yourself Parranda!",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/01-06-2027-wmw-do-it-yourself-parranda-three-kings-day-celebration-featuring-frankies-people",
+      "date": "2027-01-06",
       "spotify_url": "",
       "genres": [],
       "popularity": 0
     },
     {
-      "name": "Def Leppard",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/def-leppard-and-goo-goo-dolls-chicago-illinois-03-25-2027/event/0400654313EDF414",
-      "date": "2027-03-25",
-      "spotify_url": "https://open.spotify.com/artist/6H1RjVyNruCmrBEWRbD0VZ",
+      "name": "Richard Daza y Caribe Son",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/01-13-2027-wmw-richard-daza-y-caribe-son",
+      "date": "2027-01-13",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
+    },
+    {
+      "name": "Justin Roberts & the Not Ready For Naptime Players",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/01-17-2027-justin-roberts-and-the-not-ready-for-naptime-players",
+      "date": "2027-01-17",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
+    },
+    {
+      "name": "Peter Asher & Jeremy Clyde",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/01-17-2027-peter-asher-and-jeremy-clyde",
+      "date": "2027-01-17",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
+    },
+    {
+      "name": "The Dirty Wellies",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/01-20-2027-wmw-the-dirty-wellies",
+      "date": "2027-01-20",
+      "spotify_url": "https://open.spotify.com/artist/5vAEfMQ9GkdUpsNuJIXm9v",
+      "genres": [],
+      "popularity": 0
+    },
+    {
+      "name": "On A Winter's Night",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/01-21-2027-on-a-winters-night",
+      "date": "2027-01-21",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
+    },
+    {
+      "name": "Daniel Ochoa",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/01-27-2027-wmw-daniel-ochoa",
+      "date": "2027-01-27",
+      "spotify_url": "https://open.spotify.com/artist/6UcwopbPpg0RPgDGcvcPWo",
+      "genres": [],
+      "popularity": 11
+    },
+    {
+      "name": "Colin Hay",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/01-28-2027-colin-hay",
+      "date": "2027-01-28",
+      "spotify_url": "https://open.spotify.com/artist/5mxB08ktCukEhGMg2YZeEv",
+      "genres": [],
+      "popularity": 56
+    },
+    {
+      "name": "Alash",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/01-30-2027-alash",
+      "date": "2027-01-30",
+      "spotify_url": "https://open.spotify.com/artist/27hBqhUVPnkDTP6hDFLlOe",
+      "genres": [],
+      "popularity": 32
+    },
+    {
+      "name": "Dan Zanes + Claudia Zanes",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/01-31-2027-dan-claudia-zanes",
+      "date": "2027-01-31",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
+    },
+    {
+      "name": "Gary Louris",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/01-31-2027-gary-louris",
+      "date": "2027-01-31",
+      "spotify_url": "https://open.spotify.com/artist/1pSBByP9XAwxW5YTAIMNeZ",
       "genres": [
-        "glam metal",
-        "glam rock",
-        "classic rock"
+        "alt country",
+        "americana"
       ],
-      "popularity": 74
+      "popularity": 13
     },
     {
-      "name": "KATSEYE",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/katseye-the-wildworld-tour-chicago-illinois-01-06-2027/event/040064ABAC947B12",
-      "date": "2027-01-06",
-      "spotify_url": "https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn",
-      "genres": [],
-      "popularity": 86
-    },
-    {
-      "name": "Calvin Harris",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/calvin-harris-north-america-tour-chicago-illinois-04-30-2027/event/04006548C0DCD93B",
-      "date": "2027-04-30",
-      "spotify_url": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY",
+      "name": "Cecilia Zabala",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/02-03-2027-wmw-cecilia-zabala",
+      "date": "2027-02-03",
+      "spotify_url": "https://open.spotify.com/artist/6eqOpzqZRWWVxv31nYX3Ku",
       "genres": [
-        "edm"
+        "latin folk",
+        "nueva trova"
       ],
-      "popularity": 88
+      "popularity": 12
     },
     {
-      "name": "Gracie Abrams",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-chicago-illinois-02-12-2027/event/040064BBFB87B15B",
-      "date": "2027-02-12",
-      "spotify_url": "https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5",
+      "name": "Teen Open Mic",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/02-06-2027-teen-open-mic",
+      "date": "2027-02-06",
+      "spotify_url": "",
       "genres": [],
-      "popularity": 86
+      "popularity": 0
     },
     {
-      "name": "Jhene Aiko",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/jhene-aiko-presents-ark-to-agartha-chicago-illinois-03-21-2027/event/0400656DD5DD929E",
-      "date": "2027-03-21",
-      "spotify_url": "https://open.spotify.com/artist/5a5uowlxbW1LvuanQKYl1P",
+      "name": "Cecy Santana",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/02-10-2027-wmw-cecy-santana-carnaval-celebration",
+      "date": "2027-02-10",
+      "spotify_url": "https://open.spotify.com/artist/0Trt8slZbkg1bJijqU1iRZ",
+      "genres": [
+        "brazilian jazz"
+      ],
+      "popularity": 0
+    },
+    {
+      "name": "Mariachi Herencia de M\u00e9xico",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/02-12-2027-mariachi-herencia-de-mexico",
+      "date": "2027-02-11",
+      "spotify_url": "https://open.spotify.com/artist/1gplmH0orKJqIHGIOjhFPf",
       "genres": [],
+      "popularity": 3
+    },
+    {
+      "name": "Raga y Corridos: Celebrating Everyday Heroes",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/02-17-2027-wmw-raga-y-corridos-celebrating-everyday-heroes",
+      "date": "2027-02-17",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
+    },
+    {
+      "name": "John R. Miller / Otis Gibbs",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/02-17-2027-john-r-miller-otis-gibbs",
+      "date": "2027-02-17",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
+    },
+    {
+      "name": "Solas",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/02-20-2027-solas",
+      "date": "2027-02-20",
+      "spotify_url": "https://open.spotify.com/artist/2CGGUtRYybRjQmuUwXugeP",
+      "genres": [
+        "celtic",
+        "traditional folk",
+        "folk",
+        "traditional music"
+      ],
+      "popularity": 34
+    },
+    {
+      "name": "Masters of Hawaiian Music",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/02-24-2027-wmw-masters-of-hawaiian-music",
+      "date": "2027-02-24",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
+    },
+    {
+      "name": "L\u00fanasa",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/02-27-2027-lunasa",
+      "date": "2027-02-27",
+      "spotify_url": "https://open.spotify.com/artist/020YMlk8jpd2AKUi5B0OK1",
+      "genres": [
+        "celtic",
+        "traditional folk",
+        "celtic rock",
+        "folk"
+      ],
+      "popularity": 36
+    },
+    {
+      "name": "Lunasa",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/02-27-2027-lunasa",
+      "date": "2027-02-27",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
+    },
+    {
+      "name": "Claudia Quesada",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/03-03-2027-wmw-claudia-quesada",
+      "date": "2027-03-03",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
+    },
+    {
+      "name": "Noche de Mariachi",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/03-10-2027-wmw-noche-de-mariachi-featuring-mariachi-almenca-with-special-guests-cooper-mariachi-jaguar-juvenil-cooper-elementary-mariachi-calmeca-calmeca-academy-and-gary-elementary-mariachi",
+      "date": "2027-03-10",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
+    },
+    {
+      "name": "Jeffrey Martin",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/03-11-2027-jeffrey-martin",
+      "date": "2027-03-11",
+      "spotify_url": "https://open.spotify.com/artist/7mIGDvDuuObf7vdxapVrmZ",
+      "genres": [
+        "americana"
+      ],
+      "popularity": 39
+    },
+    {
+      "name": "Karan Casey",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/03-12-2027-karan-casey",
+      "date": "2027-03-12",
+      "spotify_url": "https://open.spotify.com/artist/204RAaZLKLwAMTGWEEVW44",
+      "genres": [
+        "celtic",
+        "traditional folk",
+        "folk",
+        "traditional music"
+      ],
+      "popularity": 26
+    },
+    {
+      "name": "Carrie Newcomer",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/03-12-2027-carrie-newcomer",
+      "date": "2027-03-12",
+      "spotify_url": "https://open.spotify.com/artist/5RsLS2CnzkMCGfl3FobdUR",
+      "genres": [
+        "folk"
+      ],
       "popularity": 30
     },
     {
-      "name": "Niall Horan",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/niall-horan-dinner-party-live-on-chicago-illinois-03-23-2027/event/040064A7DFC05998",
-      "date": "2027-03-23",
-      "spotify_url": "https://open.spotify.com/artist/1Hsdzj7Dlq2I7tHP7501T4",
+      "name": "Bell X1",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/03-14-2027-bell-x1",
+      "date": "2027-03-14",
+      "spotify_url": "https://open.spotify.com/artist/2fGa9song5Gee8UEGf6W7I",
       "genres": [],
-      "popularity": 73
+      "popularity": 45
     },
     {
-      "name": "Nickelback",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/nickelback-everything-under-the-sun-tour-chicago-illinois-02-18-2027/event/04006545A28079DF",
-      "date": "2027-02-18",
-      "spotify_url": "https://open.spotify.com/artist/6deZN1bslXzeGvOLaLMOIF",
-      "genres": [
-        "post-grunge"
-      ],
-      "popularity": 82
-    },
-    {
-      "name": "Feid",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/feid-ferxxo-the-green-star-tour-chicago-illinois-03-18-2027/event/04006562DB9A783D",
-      "date": "2027-03-18",
-      "spotify_url": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo",
-      "genres": [
-        "reggaeton",
-        "urbano latino"
-      ],
-      "popularity": 89
-    },
-    {
-      "name": "Marc Anthony",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/marc-anthony-the-last-dance-chicago-illinois-04-17-2027/event/04006550AFD1AD9E",
-      "date": "2027-04-17",
-      "spotify_url": "https://open.spotify.com/artist/4wLXwxDeWQ8mtUIRPxGiD6",
-      "genres": [
-        "salsa",
-        "merengue",
-        "bachata",
-        "latin",
-        "latin pop"
-      ],
-      "popularity": 79
-    },
-    {
-      "name": "Windy City Smokeout",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://on.fgtix.com/trk/NBTK",
-      "date": "2027-07-08",
+      "name": "Tango: From Buenos Aires to the World",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/03-17-2027-wmw-noche-de-tango",
+      "date": "2027-03-17",
       "spotify_url": "",
       "genres": [],
       "popularity": 0
     },
     {
-      "name": "Hans Zimmer",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/hans-zimmer-live-the-next-level-chicago-illinois-03-05-2027/event/0400652FC510D10C",
-      "date": "2027-03-05",
-      "spotify_url": "https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ",
+      "name": "Avi Kaplan",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/03-18-2027-avi-kaplan",
+      "date": "2027-03-18",
+      "spotify_url": "https://open.spotify.com/artist/179MtpbgyNgeNnwNVqnn4p",
       "genres": [
-        "soundtrack",
-        "score"
+        "southern gothic"
       ],
-      "popularity": 80
+      "popularity": 53
     },
     {
-      "name": "The Neighbourhood",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/q101-presents-the-neighbourhood-wourld-tour-chicago-illinois-05-08-2027/event/0400655AB9F15B64",
-      "date": "2027-05-08",
-      "spotify_url": "https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh",
+      "name": "The Okee Dokee Brothers",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/03-20-2027-the-okee-dokee-brothers",
+      "date": "2027-03-20",
+      "spotify_url": "https://open.spotify.com/artist/2RmT9R0322WMFN5x3OHMQe",
+      "genres": [
+        "children's music"
+      ],
+      "popularity": 51
+    },
+    {
+      "name": "Robbie Fulks",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/03-20-2027-robbie-fulks",
+      "date": "2027-03-20",
+      "spotify_url": "https://open.spotify.com/artist/0l5iOYpiSkQFYR3uPNoMDe",
+      "genres": [
+        "alt country",
+        "americana",
+        "outlaw country",
+        "bluegrass"
+      ],
+      "popularity": 27
+    },
+    {
+      "name": "Ladysmith Black Mambazo",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/03-21-2027-ladysmith-black-mambazo",
+      "date": "2027-03-21",
+      "spotify_url": "https://open.spotify.com/artist/3FdLhnmXynPvZkbILPpB6d",
+      "genres": [
+        "afropop"
+      ],
+      "popularity": 49
+    },
+    {
+      "name": "BombaJazz",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/03-24-2027-wmw-bombajazz-bambula-vol-1-album-release-celebration",
+      "date": "2027-03-24",
+      "spotify_url": "",
       "genres": [],
-      "popularity": 88
+      "popularity": 0
     },
     {
-      "name": "Lizzy McAlpine",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/lizzy-mcalpine-the-over-country-tour-chicago-illinois-06-29-2027/event/04006535AADD9CC0",
-      "date": "2027-06-29",
-      "spotify_url": "https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS",
+      "name": "Kelly Willis & Radney Foster",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/04-01-2027-kelly-willis-and-radney-foster",
+      "date": "2027-04-01",
+      "spotify_url": "",
       "genres": [],
-      "popularity": 78
+      "popularity": 0
     },
     {
-      "name": "Slayyyter",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-chicago-illinois-07-01-2027/event/04006554CF8ABF4E",
-      "date": "2027-07-01",
-      "spotify_url": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC",
+      "name": "Larry Campbell & Teresa Williams",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/04-03-2027-larry-campbell-and-teresa-williams",
+      "date": "2027-04-03",
+      "spotify_url": "https://open.spotify.com/artist/09rIwq5Yn0wmHD0Si2A14q",
       "genres": [
-        "hyperpop"
+        "americana",
+        "outlaw country",
+        "roots rock"
       ],
-      "popularity": 81
+      "popularity": 11
     },
     {
-      "name": "KPop Demon Hunters",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-chicago-illinois-06-19-2027/event/0400656612CD2D30",
-      "date": "2027-06-19",
-      "spotify_url": "https://open.spotify.com/artist/7mW7Tv7NvywKKXqafZo0Lc",
+      "name": "The Felice Brothers",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/04-16-2027-the-felice-brothers",
+      "date": "2027-04-16",
+      "spotify_url": "https://open.spotify.com/artist/4Ajgo7nAsTzjSFymIfBjZ1",
       "genres": [
-        "k-pop"
+        "americana",
+        "alt country"
       ],
-      "popularity": 80
+      "popularity": 45
     },
     {
-      "name": "Karan Aujla",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/karan-aujla-chicago-illinois-02-13-2027/event/04006564BDE784EF",
-      "date": "2027-02-13",
-      "spotify_url": "https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ",
-      "genres": [
-        "punjabi pop",
-        "punjabi hip hop",
-        "bhangra",
-        "desi hip hop",
-        "desi"
-      ],
-      "popularity": 82
+      "name": "Dirty Projectors (solo)",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/04-17-2027-dirty-projectors-solo",
+      "date": "2027-04-17",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
     },
     {
-      "name": "Fantasia",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/fantasia-anthony-hamilton-october-london-the-chicago-illinois-05-14-2027/event/04006536FA6FE196",
-      "date": "2027-05-14",
-      "spotify_url": "https://open.spotify.com/artist/7xAcVHPiirnUqfdqo0USb1",
+      "name": "Bruce Cockburn",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/04-23-2027-bruce-cockburn",
+      "date": "2027-04-23",
+      "spotify_url": "https://open.spotify.com/artist/4sh4MHP7lhrSUakxwZzwqz",
       "genres": [
-        "r&b"
+        "singer-songwriter",
+        "folk rock"
       ],
-      "popularity": 60
+      "popularity": 47
     },
     {
-      "name": "Cleo Sol",
-      "venue": "United Center",
-      "venue_url": "https://www.unitedcenter.com/events/",
-      "show_url": "https://www.ticketmaster.com/cleo-sol-gentlewoman-tour-chicago-illinois-04-21-2027/event/0400653CD6E3BFF0",
-      "date": "2027-04-21",
-      "spotify_url": "https://open.spotify.com/artist/3ETLPQkcEd7z4k3IbZmXMq",
+      "name": "Jorma Kaukonen",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/04-25-2027-jorma-kaukonen",
+      "date": "2027-04-25",
+      "spotify_url": "https://open.spotify.com/artist/55CXG5KDJpRYwBopfYAJHa",
       "genres": [
-        "neo soul",
-        "alternative r&b",
-        "uk r&b"
+        "jam band",
+        "country blues"
       ],
-      "popularity": 67
+      "popularity": 34
+    },
+    {
+      "name": "Darlingside",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/05-21-2027-darlingside",
+      "date": "2027-05-21",
+      "spotify_url": "https://open.spotify.com/artist/3DkhgIw7lIyxekurpXNTrm",
+      "genres": [
+        "indie folk",
+        "folk pop"
+      ],
+      "popularity": 42
+    },
+    {
+      "name": "The Working Songwriter Forum",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/06-04-2027-the-working-songwriter-forum",
+      "date": "2027-06-04",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
+    },
+    {
+      "name": "Fretboard Summit 2027 - 3-day All Access",
+      "venue": "Old Town School of Folk Music",
+      "venue_url": "https://www.oldtownschool.org/concerts/",
+      "show_url": "https://www.oldtownschool.org/concerts/2027/08-19-2027-fretboard-summit-2027",
+      "date": "2027-08-19",
+      "spotify_url": "",
+      "genres": [],
+      "popularity": 0
     }
   ]
 }
