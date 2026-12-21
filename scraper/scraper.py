@@ -36,6 +36,11 @@ def main():
             artists = get_artists()
             artist_names = [a["name"] for a in artists]
             print(f"Found {len(artists)} artists: {artist_names}")
+            if not artists:
+                # Almost always a blocked or changed venue site, not a venue with no shows.
+                # Leave the existing playlist alone rather than emptying it.
+                print(f"WARNING: no artists found for {name}; leaving its playlist unchanged.")
+                continue
             metadata = update_playlist(artist_names, playlist_id)
             print(f"Playlist updated.")
             meta_by_name = {m["name"]: m for m in metadata}
