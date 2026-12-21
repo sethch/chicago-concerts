@@ -21,7 +21,7 @@ A static site that tracks upcoming shows at Chicago music venues. Every Monday a
 | Schubas / Lincoln Hall | requests + BeautifulSoup |
 | Empty Bottle | Ticketmaster Discovery API |
 | Thalia Hall | Ticketmaster Discovery API |
-| Riviera Theatre | requests + BeautifulSoup (jamusa.com) |
+| Riviera Theatre | jamusa.com, falling back to Songkick when blocked (partial list) |
 | Subterranean | Songkick event data (subt.net blocks scrapers; partial list) |
 | Salt Shed | Ticketmaster Discovery API |
 | Metro | requests + BeautifulSoup |
@@ -35,6 +35,7 @@ A static site that tracks upcoming shows at Chicago music venues. Every Monday a
 scraper/
   venues/          One module per venue, each exports get_artists() -> list[dict]
   venues/ticketmaster.py   Shared Ticketmaster API client (pagination, dedup, dates)
+  venues/songkick.py       Shared Songkick reader for venues whose sites block scrapers
   scraper.py       Main entry; scrapes venues, updates playlists, writes docs/data.json
   spotify.py       Spotify client (refresh token auth) + playlist updater
   requirements.txt

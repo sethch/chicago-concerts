@@ -2,9 +2,13 @@ import requests
 from bs4 import BeautifulSoup
 from datetime import datetime
 
-# rivieratheatre.com now redirects to Jam Productions' site, which rejects
-# requests that don't look like a real browser (HTTP 406).
+from venues import songkick
+
+# rivieratheatre.com now redirects to Jam Productions' site, which rejects requests that
+# don't look like a real browser, and also rejects GitHub Actions' servers (HTTP 406).
+# Try it first (fuller listing); fall back to Songkick (partial listing) if blocked.
 URL = "https://www.jamusa.com/venues/riviera-theatre"
+SONGKICK_VENUE = "1284-riviera-theatre"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
                   "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -21,6 +25,17 @@ def _parse_date(text):
 
 
 def get_artists() -> list[dict]:
+    try:
+        artists = _from_jam()
+        if artists:
+            return artists
+        print("Riviera: no events found on jamusa.com, falling back to Songkick")
+    except requests.RequestException as e:
+        print(f"Riviera: jamusa.com unavailable ({e}), falling back to Songkick")
+    return songkick.get_artists(SONGKICK_VENUE)
+
+
+def _from_jam() -> list[dict]:
     page = requests.get(URL, headers=HEADERS, timeout=30)
     page.raise_for_status()
     soup = BeautifulSoup(page.text, "html.parser")
