@@ -21,16 +21,13 @@ A static site that tracks upcoming shows at Chicago music venues. Every Monday a
 | Schubas / Lincoln Hall | requests + BeautifulSoup |
 | Empty Bottle | Ticketmaster Discovery API |
 | Thalia Hall | Ticketmaster Discovery API |
-| Riviera Theatre | requests + BeautifulSoup |
-| Subterranean | requests + BeautifulSoup |
+| Riviera Theatre | requests + BeautifulSoup (jamusa.com) |
+| Subterranean | Songkick event data (subt.net blocks scrapers; partial list) |
 | Salt Shed | Ticketmaster Discovery API |
 | Metro | requests + BeautifulSoup |
 | Bottom Lounge | Ticketmaster Discovery API |
 | Aragon Ballroom | Ticketmaster Discovery API |
-| Soldier Field | Ticketmaster Discovery API |
-| Wrigley Field | Ticketmaster Discovery API |
-| Northerly Island | Ticketmaster Discovery API |
-| United Center | Ticketmaster Discovery API |
+| Old Town School of Folk Music | requests + BeautifulSoup |
 
 ## Structure
 

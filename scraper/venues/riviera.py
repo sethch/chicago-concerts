@@ -2,8 +2,15 @@ import requests
 from bs4 import BeautifulSoup
 from datetime import datetime
 
-URL = "https://www.rivieratheatre.com/events"
-HEADERS = {"User-Agent": "Mozilla/5.0"}
+# rivieratheatre.com now redirects to Jam Productions' site, which rejects
+# requests that don't look like a real browser (HTTP 406).
+URL = "https://www.jamusa.com/venues/riviera-theatre"
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+}
 
 
 def _parse_date(text):
@@ -14,7 +21,8 @@ def _parse_date(text):
 
 
 def get_artists() -> list[dict]:
-    page = requests.get(URL, headers=HEADERS, verify=False)
+    page = requests.get(URL, headers=HEADERS, timeout=30)
+    page.raise_for_status()
     soup = BeautifulSoup(page.text, "html.parser")
     artists = []
     seen = set()
